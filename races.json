@@ -1,9 +1,28 @@
 {
-  "generated": "2026-11-26T18:42:36Z",
+  "generated": "2026-11-30T21:46:00Z",
   "zipcode": "06825",
   "radius_mi": 50,
   "count": 200,
   "races": [
+    {
+      "id": 221488,
+      "name": "Race Through Connecticut 1M, 5K, 10K, 13.1, 26.2",
+      "date": null,
+      "city": "Stanford",
+      "state": "CT",
+      "zipcode": "06831",
+      "distance_mi": null,
+      "distances": [
+        "1 Miles",
+        "5K",
+        "10K",
+        "13.1 Miles",
+        "26.2 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Stanford/2027CT",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-247516-1790864671.8761-0.bQVM0F.png",
+      "reg_open": "T"
+    },
     {
       "id": 58724,
       "name": "North Jersey Masters 5K Beginner Running Program",
@@ -94,21 +113,6 @@
       "distances": [],
       "url": "https://runsignup.com/Race/AU/Rishikesh/YogainRishikesh",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race127568-logo-0.bIoh70.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 188064,
-      "name": "AIR Miles for Audio Creators: Run. Walk. Advocate",
-      "date": null,
-      "city": "New York",
-      "state": "NY",
-      "zipcode": "10018",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/NewYork/airmilespublicmedia",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-258911-1773100193.9684-0.bPR1YH.png",
       "reg_open": "F"
     },
     {
@@ -287,40 +291,6 @@
       "reg_open": "F"
     },
     {
-      "id": 207013,
-      "name": "Fleet Feet Hartford Fall 2026 5k & 10k Training Programs",
-      "date": "09/19/2026",
-      "city": "West Hartford",
-      "state": "CT",
-      "zipcode": "06107",
-      "distance_mi": null,
-      "distances": [
-        "5K",
-        "10K"
-      ],
-      "url": "https://runsignup.com/Race/CT/WestHartford/FleetFeetHartfordSummer5k10kTrainingPrograms",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-282016-1788210649.0138-0.bQLE3z.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 186344,
-      "name": "Thanksgiving Turkey Gobble Trot Virtual 5K/10K/13.1 (Anywhere)",
-      "date": "10/01/2026",
-      "city": "New York",
-      "state": "NY",
-      "zipcode": "10001",
-      "distance_mi": 47,
-      "distances": [
-        "5K",
-        "10K",
-        "13.1 Miles",
-        "1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/NewYork/ThanksgivingTurkeyGobbleTrotVirtual",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-253006-1745452134.2347-0.bOcxXM.png",
-      "reg_open": "T"
-    },
-    {
       "id": 209406,
       "name": "191 Run",
       "date": "10/15/2026",
@@ -331,19 +301,6 @@
       "distances": [],
       "url": "https://runsignup.com/Race/NY/NewYork/Run191",
       "logo": "",
-      "reg_open": "F"
-    },
-    {
-      "id": 66361,
-      "name": "Rockland Road Runners Turkey Trot Training Program for The Marisa Fund",
-      "date": "10/18/2026",
-      "city": "Valley Cottage",
-      "state": "NY",
-      "zipcode": "10989",
-      "distance_mi": null,
-      "distances": [],
-      "url": "https://runsignup.com/Race/NY/ValleyCottage/RocklandRoadRunnersTurkeyTrotTrainingProgram",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/img/logos/genericWebsiteLogos/running-shoe-300px.bMjMog.png",
       "reg_open": "F"
     },
     {
@@ -388,7 +345,7 @@
       ],
       "url": "https://runsignup.com/Race/NY/NewYork/TRCTurkeyTrot",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-262501-1757426674.0262-0.bOWdpY.png",
-      "reg_open": "T"
+      "reg_open": "F"
     },
     {
       "id": 218097,
@@ -421,632 +378,6 @@
       "reg_open": "F"
     },
     {
-      "id": 218287,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - USA",
-      "date": "11/21/2026",
-      "city": "USA",
-      "state": "NY",
-      "zipcode": "10036",
-      "distance_mi": 46,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/USA/HometownTurkeyTrotVirtual5KUSA",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 218517,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Yonkers",
-      "date": "11/21/2026",
-      "city": "Yonkers",
-      "state": "NY",
-      "zipcode": "10705",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Yonkers/HometownTurkeyTrotVirtual5KYonkers",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220944,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Franklin Square",
-      "date": "11/21/2026",
-      "city": "Franklin Square",
-      "state": "NY",
-      "zipcode": "11010",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/FranklinSquare/HometownTurkeyTrotVirtual5KFranklinSquare",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220945,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - New Hyde Park",
-      "date": "11/21/2026",
-      "city": "New Hyde Park",
-      "state": "NY",
-      "zipcode": "11040",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/NewHydePark/HometownTurkeyTrotVirtual5KNewHydePark",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220946,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Mineola",
-      "date": "11/21/2026",
-      "city": "Mineola",
-      "state": "NY",
-      "zipcode": "11501",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Mineola/HometownTurkeyTrotVirtual5KMineola",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 218666,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Hartford",
-      "date": "11/21/2026",
-      "city": "Hartford",
-      "state": "CT",
-      "zipcode": "06103",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Hartford/HometownTurkeyTrotVirtual5KHartford",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 218621,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - New Haven",
-      "date": "11/21/2026",
-      "city": "New Haven",
-      "state": "CT",
-      "zipcode": "06510",
-      "distance_mi": 21,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/NewHaven/HometownTurkeyTrotVirtual5KNewHaven",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 218590,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Bridgeport",
-      "date": "11/21/2026",
-      "city": "Bridgeport",
-      "state": "CT",
-      "zipcode": "06608",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Bridgeport/HometownTurkeyTrotVirtual5KBridgeport",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 218685,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Waterbury",
-      "date": "11/21/2026",
-      "city": "Waterbury",
-      "state": "CT",
-      "zipcode": "06702",
-      "distance_mi": 31,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Waterbury/HometownTurkeyTrotVirtual5KWaterbury",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 218835,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Norwalk",
-      "date": "11/21/2026",
-      "city": "Norwalk",
-      "state": "CT",
-      "zipcode": "06851",
-      "distance_mi": 8,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Norwalk/HometownTurkeyTrotVirtual5KNorwalkCT",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 218618,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Stamford",
-      "date": "11/21/2026",
-      "city": "Stamford",
-      "state": "CT",
-      "zipcode": "06901",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Stamford/HometownTurkeyTrotVirtual5KStamford",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220943,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Valley Stream",
-      "date": "11/21/2026",
-      "city": "Valley Stream",
-      "state": "NY",
-      "zipcode": "11580",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/ValleyStream/HometownTurkeyTrotVirtual5KValleyStream",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220947,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Westbury",
-      "date": "11/21/2026",
-      "city": "Westbury",
-      "state": "NY",
-      "zipcode": "11590",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Westbury/HometownTurkeyTrotVirtual5KWestbury",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220958,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Bay Shore",
-      "date": "11/21/2026",
-      "city": "Bay Shore",
-      "state": "NY",
-      "zipcode": "11706",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/BayShore/HometownTurkeyTrotVirtual5KBayShore",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220957,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Brentwood",
-      "date": "11/21/2026",
-      "city": "Brentwood",
-      "state": "NY",
-      "zipcode": "11717",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Brentwood/HometownTurkeyTrotVirtual5KBrentwood",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220954,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Commack",
-      "date": "11/21/2026",
-      "city": "Commack",
-      "state": "NY",
-      "zipcode": "11725",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Commack/HometownTurkeyTrotVirtual5KCommack",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220961,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Coram",
-      "date": "11/21/2026",
-      "city": "Coram",
-      "state": "NY",
-      "zipcode": "11727",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Coram/HometownTurkeyTrotVirtual5KCoram",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220953,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Deer Park",
-      "date": "11/21/2026",
-      "city": "Deer Park",
-      "state": "NY",
-      "zipcode": "11729",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/DeerPark/HometownTurkeyTrotVirtual5KDeerPark",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220948,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Levittown",
-      "date": "11/21/2026",
-      "city": "Levittown",
-      "state": "NY",
-      "zipcode": "11756",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Levittown/HometownTurkeyTrotVirtual5KLevittown",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220960,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Medford",
-      "date": "11/21/2026",
-      "city": "Medford",
-      "state": "NY",
-      "zipcode": "11763",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Medford/HometownTurkeyTrotVirtual5KMedfordNY",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220962,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Rocky Point",
-      "date": "11/21/2026",
-      "city": "Rocky Point",
-      "state": "NY",
-      "zipcode": "11778",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/RockyPoint/HometownTurkeyTrotVirtual5KRockyPoint",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220959,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Ronkonkoma",
-      "date": "11/21/2026",
-      "city": "Ronkonkoma",
-      "state": "NY",
-      "zipcode": "11779",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Ronkonkoma/HometownTurkeyTrotVirtual5KRonkonkoma",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220956,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Hauppauge",
-      "date": "11/21/2026",
-      "city": "Hauppauge",
-      "state": "NY",
-      "zipcode": "11788",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Hauppauge/HometownTurkeyTrotVirtual5KHauppauge",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220951,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Syosset",
-      "date": "11/21/2026",
-      "city": "Syosset",
-      "state": "NY",
-      "zipcode": "11791",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Syosset/HometownTurkeyTrotVirtual5KSyosset",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220952,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Wantagh",
-      "date": "11/21/2026",
-      "city": "Wantagh",
-      "state": "NY",
-      "zipcode": "11793",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Wantagh/HometownTurkeyTrotVirtual5KWantagh",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220949,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Hicksville",
-      "date": "11/21/2026",
-      "city": "Hicksville",
-      "state": "NY",
-      "zipcode": "11801",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Hicksville/HometownTurkeyTrotVirtual5KHicksville",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220950,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Plainview",
-      "date": "11/21/2026",
-      "city": "Plainview",
-      "state": "NY",
-      "zipcode": "11803",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Plainview/HometownTurkeyTrotVirtual5KPlainview",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 220963,
-      "name": "2026 Hometown Turkey Trot Virtual 5K - Riverhead",
-      "date": "11/21/2026",
-      "city": "Valley Stream",
-      "state": "NY",
-      "zipcode": "11901",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/ValleyStream/HometownTurkeyTrotVirtual5KRiverhead",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295785-1793914704.923-0.bQ7pDq.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 159489,
-      "name": "4th Annual Lettuce Run for the Friendly Fridge BX",
-      "date": "11/22/2026",
-      "city": "Bronx",
-      "state": "NY",
-      "zipcode": "10471",
-      "distance_mi": null,
-      "distances": [
-        "5K",
-        "1 Miles",
-        "0.5 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/Bronx/LettuceRun5K",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-223453-1761226852.5344-0.bO-JbK.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 184774,
-      "name": "Hip-Hop Turkey Trot",
-      "date": "11/26/2026",
-      "city": "Bronx",
-      "state": "NY",
-      "zipcode": "10473",
-      "distance_mi": null,
-      "distances": [
-        "2.5 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/Bronx/HipHopTurkeyTrot",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-254773-1787857702.8055-0.bQKiSM.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 151500,
-      "name": "The Cold SpringTurkey Trot",
-      "date": "11/26/2026",
-      "city": "Cold Spring",
-      "state": "NY",
-      "zipcode": "10516",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/ColdSpring/ColdSpringTurkeyTrot",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-213993-1792161535.4411-0.bQ0JB_.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 81256,
-      "name": "Somers Track & Field Booster Club 8th Annual Thanksgiving Turkey Trot",
-      "date": "11/26/2026",
-      "city": "Somers",
-      "state": "NY",
-      "zipcode": "10540",
-      "distance_mi": null,
-      "distances": [
-        "5K",
-        "1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/Somers/SomersTurkeyTrot",
-      "logo": "",
-      "reg_open": "F"
-    },
-    {
-      "id": 94224,
-      "name": "2026 Love4Lucas Turkey Trot 5K",
-      "date": "11/26/2026",
-      "city": "Pound Ridge",
-      "state": "NY",
-      "zipcode": "10576",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/PoundRidge/L4LVirtual5KRunWalk",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-100867-1792672586.7552-0.bQ2Gnk.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 50146,
-      "name": "Westchester Turkey Trot 10K & 5K presented by Northwell Orthopedics",
-      "date": "11/26/2026",
-      "city": "Valhalla",
-      "state": "NY",
-      "zipcode": "10595",
-      "distance_mi": null,
-      "distances": [
-        "5K",
-        "10K",
-        "100m"
-      ],
-      "url": "https://runsignup.com/Race/NY/Valhalla/QueensTurkeyTrot5k8k",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race50146-logo-0.bKRXui.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 138958,
-      "name": "Senator Terrence Murphy's Annual Turkey Trot 2026",
-      "date": "11/26/2026",
-      "city": "Yorktown Heights",
-      "state": "NY",
-      "zipcode": "10598",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/YorktownHeights/SenatorTerrenceMurphysAnnualTurkeyTrot2022",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race138958-logo-0.bLqOfn.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 11019,
-      "name": "5 Mile Turkey Trot for The Marisa Fund",
-      "date": "11/26/2026",
-      "city": "Congers",
-      "state": "NY",
-      "zipcode": "10920",
-      "distance_mi": null,
-      "distances": [
-        "5 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/Congers/5mileturkeytrotforthemarisafund",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race11019-scaled-logo-0.bysXGX.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 55712,
-      "name": "Sri Chinmoy Thanksgiving Day 5K, 10K & Kids Race",
-      "date": "11/26/2026",
-      "city": "New York",
-      "state": "NY",
-      "zipcode": "11375",
-      "distance_mi": null,
-      "distances": [
-        "5K",
-        "10K"
-      ],
-      "url": "https://runsignup.com/Race/NY/NewYork/SriChinmoyThanksgivingDay5K10K",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race55712-scaled-logo-0.bMieEq.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 160101,
-      "name": "Gratitude",
-      "date": "11/26/2026",
-      "city": "Richmond Hill",
-      "state": "NY",
-      "zipcode": "11418",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/RichmondHill/Gratitude",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-224202-1764839399.4688-0.bPmu_N.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 78188,
-      "name": "19th Annual Blue Point Turkey Trot",
-      "date": "11/26/2026",
-      "city": "Blue Point",
-      "state": "NY",
-      "zipcode": "11715",
-      "distance_mi": null,
-      "distances": [
-        "3.1 Miles",
-        "1.5 Miles",
-        "0.25 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/BluePoint/SmilesTurkeyTrot19",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-84839-1758549715.4663-0.bO0vBt.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 121642,
-      "name": "MATTITUCK-CUTCHOGUE TURKEY TROT 5K",
-      "date": "11/26/2026",
-      "city": "Mattituck",
-      "state": "NY",
-      "zipcode": "11952",
-      "distance_mi": null,
-      "distances": [
-        "3.1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/Mattituck/MATTITUCKCUTCHOGUEATHLETICBOOSTERCLUBTURKEYTROT5K",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race121642-logo-0.bJubx0.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 81552,
-      "name": "Mid-Hudson Road Runners Club Annual Turkey Trot",
-      "date": "11/26/2026",
-      "city": "Lagrangeville",
-      "state": "NY",
-      "zipcode": "12540",
-      "distance_mi": null,
-      "distances": [
-        "5 Miles",
-        "2 Miles",
-        "25K",
-        "1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/Lagrangeville/MidHudsonRoadRunnersClubAnnualTurkeyTrot",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-88203-1791907916.3991-0.bQZLHm.png",
-      "reg_open": "T"
-    },
-    {
       "id": 77006,
       "name": "Be Grateful 5K",
       "date": "11/26/2026",
@@ -1059,420 +390,6 @@
       ],
       "url": "https://runsignup.com/Race/NJ/RochellePark/BeGrateful5K",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race77006-logo-0.bC_M8Y.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 190711,
-      "name": "2026 River Vale Run 4 the Love and Fitness with Friends Turkey Trot Charity 5K",
-      "date": "11/26/2026",
-      "city": "River Vale",
-      "state": "NJ",
-      "zipcode": "07675",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NJ/RiverVale/RiverValeTurkeyTrotFamily5KRunWalkForCharity",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-262048-1780522754.449-0.bQij8c.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 189330,
-      "name": "Falcon 5K Turkey Trot",
-      "date": "11/26/2026",
-      "city": "Avon",
-      "state": "CT",
-      "zipcode": "06001",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Avon/Falcon5KTurkeyTrot3",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-260387-1755184472.8547-0.bONF1y.jpg",
-      "reg_open": "F"
-    },
-    {
-      "id": 99506,
-      "name": "15th Annual O'BRiley 5K Turkey Trot AT 9AM",
-      "date": "11/26/2026",
-      "city": "Collinsville",
-      "state": "CT",
-      "zipcode": "06022",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Collinsville/VIRTUAL9thAnnualOBRiley5KTurkeyTrot",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race99506-logo-0.bFyGSj.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 213739,
-      "name": "Powerhouse Thanksgiving Road Race",
-      "date": "11/26/2026",
-      "city": "Berlin",
-      "state": "CT",
-      "zipcode": "06037",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Berlin/PowerhouseThanksgivingRoadRace",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-290246-1787776298.8505-0.bQJ00Q.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 120404,
-      "name": "2026 Web Hill Turkey Trot - 5K - Official registration is now closed. This allows us to make sure registered participants receive available swag.  Still want to join us? Please do! You\u2019re welcome to make a donation using the link above and join us for the Turkey Trot!",
-      "date": "11/26/2026",
-      "city": "West Hartford",
-      "state": "CT",
-      "zipcode": "06107",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/WestHartford/WebsterHillPTOTurkeyTrot2021",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race120404-logo-0.bJwN9-.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 85945,
-      "name": "Branford Thanksgiving 5K",
-      "date": "11/26/2026",
-      "city": "Branford",
-      "state": "CT",
-      "zipcode": "06405",
-      "distance_mi": null,
-      "distances": [
-        "5K",
-        "0.5 Miles",
-        "2 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Branford/BranfordRotaryBC2Thanksgiving5K",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race85945-logo-0.bLQPXU.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 143253,
-      "name": "Lenny and Joe's Madison Turkey Trot",
-      "date": "11/26/2026",
-      "city": "Madison",
-      "state": "CT",
-      "zipcode": "06443",
-      "distance_mi": null,
-      "distances": [
-        "5 Miles",
-        "2 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Madison/LennyandJoesMadisonTurkeyTrot",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-204396-1792523738.839-0.bQ173A.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 69572,
-      "name": "Newtown Turkey Trot",
-      "date": "11/26/2026",
-      "city": "Newtown",
-      "state": "CT",
-      "zipcode": "06470",
-      "distance_mi": 16,
-      "distances": [
-        "5K",
-        "2.5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Newtown/NewtownTurkeyTrot",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-76239-1776874398.388-0.bP6poE.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 99724,
-      "name": "Commodore Hull Thanksgiving Day 5k Road Race",
-      "date": "11/26/2026",
-      "city": "Shelton",
-      "state": "CT",
-      "zipcode": "06484",
-      "distance_mi": 13,
-      "distances": [
-        "3.1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Shelton/CommodoreHullVirtualRoadRace",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-106365-1724800958.5896-0.bMZL--.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 132643,
-      "name": "2026 Southbury Turkey Trot 5K & Kids Fun Run",
-      "date": "11/26/2026",
-      "city": "Southbury",
-      "state": "CT",
-      "zipcode": "06488",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Southbury/SouthburyTurkeyTrot5K",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race132643-logo-0.bIXo55.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 145266,
-      "name": "Run Turkey Run! Thanksgiving Day 5K",
-      "date": "11/26/2026",
-      "city": "Hamden",
-      "state": "CT",
-      "zipcode": "06514",
-      "distance_mi": null,
-      "distances": [
-        "3.1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Hamden/RunTurkeyRunThanksgivingDay5K",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race145266-logo-0.bKhg22.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 383,
-      "name": "Stratford Turkey Day Trot",
-      "date": "11/26/2026",
-      "city": "Stratford",
-      "state": "CT",
-      "zipcode": "06615",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Stratford/StratfordTurkeyDayTrot",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-7601-1722567323.0472-0.bMReQB.jpg",
-      "reg_open": "T"
-    },
-    {
-      "id": 191976,
-      "name": "Soul n Body Thanksgiving Trail Run",
-      "date": "11/26/2026",
-      "city": "Wolcott",
-      "state": "CT",
-      "zipcode": "06716",
-      "distance_mi": null,
-      "distances": [
-        "3.5 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Wolcott/SoulnBodyThanksgiving5k",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-259991-1754661761.3331-0.bOLGob.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 208613,
-      "name": "Roxbury Thanksgiving Day Charity Race",
-      "date": "11/26/2026",
-      "city": "Roxbury",
-      "state": "CT",
-      "zipcode": "06783",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Roxbury/RoxburyThanksgivingDayCharityRace",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-283989-1780498384.1974-0.bQid_q.jpg",
-      "reg_open": "F"
-    },
-    {
-      "id": 65231,
-      "name": "Bethel Turkey Trot",
-      "date": "11/26/2026",
-      "city": "Bethel",
-      "state": "CT",
-      "zipcode": "06801",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Bethel/BethelTurkeyTrot",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race65231-logo-0.bB-kR8.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 97446,
-      "name": "Rowayton Turkey Trot",
-      "date": "11/26/2026",
-      "city": "Norwalk",
-      "state": "CT",
-      "zipcode": "06853",
-      "distance_mi": null,
-      "distances": [
-        "5K",
-        "1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Norwalk/RowaytonTurkeyTrot",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race97446-logo-0.bLh4jo.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 194838,
-      "name": "Los runners  and friends turkey trout",
-      "date": "11/26/2026",
-      "city": "Norwalk",
-      "state": "CT",
-      "zipcode": "06855",
-      "distance_mi": null,
-      "distances": [
-        "3.5 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Norwalk/LosRunnersAndFriendsTurkeyTroutout",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-266943-1793751748.2537-0.bQ6NRe.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 102066,
-      "name": "Boys & Girls Club of Ridgefield 45th Annual Turkey Trot",
-      "date": "11/26/2026",
-      "city": "Ridgefield",
-      "state": "CT",
-      "zipcode": "06877",
-      "distance_mi": null,
-      "distances": [
-        "5K",
-        "1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Ridgefield/RidgefieldTurkeyTrot",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-108707-1789397231.7934-0.bQQaJV.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 99873,
-      "name": "Pequot Runners Thanksgiving Day Race",
-      "date": "11/26/2026",
-      "city": "Southport",
-      "state": "CT",
-      "zipcode": "06890",
-      "distance_mi": null,
-      "distances": [
-        "5 Miles",
-        "2.6 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Southport/PequotRunners5MileTDayRace",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race99873-logo-0.bHn-WN.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 50934,
-      "name": "The Joyce Allen Great Turkey Escape",
-      "date": "11/26/2026",
-      "city": "Redding",
-      "state": "CT",
-      "zipcode": "06896",
-      "distance_mi": null,
-      "distances": [
-        "5K",
-        "1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Redding/TheGreatTurkeyEscape",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-57630-1749945064.9468-0.bOtGRO.jpg",
-      "reg_open": "F"
-    },
-    {
-      "id": 217864,
-      "name": "Palisades Dock-to-Dock Turkey Trot",
-      "date": "11/26/2026",
-      "city": "Fort Lee",
-      "state": "NJ",
-      "zipcode": "07024",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NJ/FortLee/HudsonDockToDockTurkeyTrot",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295276-1793730276.7347-0.bQ6IBK.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 39270,
-      "name": "The Racefaster Thanksgiving Day Run",
-      "date": "11/26/2026",
-      "city": "Glen Rock",
-      "state": "NJ",
-      "zipcode": "07452",
-      "distance_mi": null,
-      "distances": [
-        "3.1 Miles",
-        "1K"
-      ],
-      "url": "https://runsignup.com/Race/NJ/GlenRock/TheGlenRockThanksgivingDayRun",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race39270-logo-0.bAcBJH.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 151295,
-      "name": "Leonia Turkey Trot 2026",
-      "date": "11/26/2026",
-      "city": "Leonia",
-      "state": "NJ",
-      "zipcode": "07605",
-      "distance_mi": null,
-      "distances": [
-        "3.1 Miles",
-        "1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NJ/Leonia/LeoniaTurkeyTrot",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/img/logos/genericWebsiteLogos/ultra-300px.bMjMog.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 153876,
-      "name": "Darien Depot Overstuffed Turkey Trot 5K and 1 Mile Fun Run",
-      "date": "11/27/2026",
-      "city": "Darien",
-      "state": "CT",
-      "zipcode": "06820",
-      "distance_mi": 11,
-      "distances": [
-        "5K",
-        "1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Darien/DarienDepotOverstuffed",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race153876-logo-0.bLgZr1.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 136460,
-      "name": "Run Santa Run",
-      "date": "11/28/2026",
-      "city": "New Milford",
-      "state": "CT",
-      "zipcode": "06776",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/NewMilford/RSR5K",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race136460-logo-0.bJjJom.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 201306,
-      "name": "Roxbury Road Race Series #36",
-      "date": "11/28/2026",
-      "city": "Roxbury",
-      "state": "CT",
-      "zipcode": "06783",
-      "distance_mi": null,
-      "distances": [
-        "6.4 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Roxbury/RoxburyRoadRaceSeries36",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-273107-1771182761.4523-0.bPKHQP.jpg",
-      "reg_open": "T"
-    },
-    {
-      "id": 220800,
-      "name": "Canceled-Due to meet logistics-ASKiSI Sport Performance Inaugural Tarrywile XC Turkey Loop Trotdown-",
-      "date": "11/28/2026",
-      "city": "Danbury",
-      "state": "CT",
-      "zipcode": "06810",
-      "distance_mi": null,
-      "distances": [],
-      "url": "https://runsignup.com/Race/CT/Danbury/ASKiSISportPerformanceInauguralTarrywilleXCTurkeyLoopTrotdown",
-      "logo": "",
       "reg_open": "F"
     },
     {
@@ -1489,215 +406,7 @@
       ],
       "url": "https://runsignup.com/Race/CT/Greenwich/GreenwichAllianceTurkeyTrot",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-215764-1789572942.5889-0.bQQRDo.jpg",
-      "reg_open": "T"
-    },
-    {
-      "id": 201468,
-      "name": "Coffee Lovers Run 5K/10K/13.1 NYC",
-      "date": "11/28/2026",
-      "city": "New York City",
-      "state": "NY",
-      "zipcode": "10001",
-      "distance_mi": 47,
-      "distances": [
-        "5K",
-        "10K",
-        "13.1 Miles",
-        "1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/NewYorkCity/CoffeeLoversRun5K10KNYC1128",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-275296-1787669616.8785-0.bQJAXW.png",
       "reg_open": "F"
-    },
-    {
-      "id": 205282,
-      "name": "Thanksgiving Gobble Trot Run 5K/10K/13.1 NYC",
-      "date": "11/28/2026",
-      "city": "New York City",
-      "state": "NY",
-      "zipcode": "10001",
-      "distance_mi": 47,
-      "distances": [
-        "5K",
-        "10K",
-        "13.1 Miles",
-        "1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/NewYorkCity/ThanksgivingGobbleTrotRun5K10KNYC1128",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-271248-1768499966.5873-0.bPAsR-.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 215774,
-      "name": "The VCTC Pete McArdle 9-mile XC Trail Race",
-      "date": "11/28/2026",
-      "city": "Bronx",
-      "state": "NY",
-      "zipcode": "10471",
-      "distance_mi": null,
-      "distances": [],
-      "url": "https://runsignup.com/Race/NY/Bronx/TheVCTCPeteMcArdleMileXCTrailRace",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-292730-1790508935.9338-0.bQUp-h.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 67464,
-      "name": "Bedford Turkey Trot",
-      "date": "11/28/2026",
-      "city": "Bedford",
-      "state": "NY",
-      "zipcode": "10506",
-      "distance_mi": null,
-      "distances": [
-        "3.5 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/Bedford/BedfordTurkeyTrot",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race67464-logo-0.bBTTEp.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 218329,
-      "name": "Rye Turkey Run",
-      "date": "11/28/2026",
-      "city": "Rye",
-      "state": "NY",
-      "zipcode": "10580",
-      "distance_mi": 24,
-      "distances": [
-        "3.1 Miles",
-        "5.3 Miles",
-        "1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/Rye/RyeTurkeyRun",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-295890-1795212196.5624-0.bRamoK.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 165241,
-      "name": "Pelham Half Marathon, 10K and 1K Kids Fun Run",
-      "date": "11/28/2026",
-      "city": "Pelham",
-      "state": "NY",
-      "zipcode": "10803",
-      "distance_mi": null,
-      "distances": [
-        "10K",
-        "13.1 Miles",
-        "1K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Pelham/PelhamHalfMarathonand10K",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-230568-1751545830.8457-0.bOzNFM.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 38812,
-      "name": "New York City Turkey Trot Half Marathon & 5K",
-      "date": "11/28/2026",
-      "city": "Queens",
-      "state": "NY",
-      "zipcode": "11375",
-      "distance_mi": null,
-      "distances": [
-        "13.1 Miles",
-        "5K",
-        "100m"
-      ],
-      "url": "https://runsignup.com/Race/NY/Queens/nycTurkeyTrot",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race38812-logo-0.bKRXB7.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 39330,
-      "name": "Mount Sinai Turkey Trot 5K",
-      "date": "11/28/2026",
-      "city": "Mount Sinai",
-      "state": "NY",
-      "zipcode": "11766",
-      "distance_mi": null,
-      "distances": [
-        "5K",
-        "1K"
-      ],
-      "url": "https://runsignup.com/Race/NY/MountSinai/MountSinaiTurkeyTrot5K",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race39330-scaled-logo-0.byum92.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 139033,
-      "name": "Fleet Feet Poughkeepsie's 2026 Grateful Gallop 5K to Benefit Dutchess Outreach",
-      "date": "11/28/2026",
-      "city": "Lagrangeville",
-      "state": "NY",
-      "zipcode": "12540",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Lagrangeville/FleetFeetPoughkeepsiesGratefulGallop",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-145602-1791386530.2624-0.bQXMoI.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 153366,
-      "name": "The ODO Gobbler Run & Ruck",
-      "date": "11/28/2026",
-      "city": "South Glastonbury",
-      "state": "CT",
-      "zipcode": "06073",
-      "distance_mi": null,
-      "distances": [
-        "5K",
-        "5 Miles",
-        "1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/SouthGlastonbury/ODOGobblerRunRuck",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-216153-1783959322.2543-0.bQvq8A.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 217104,
-      "name": "Durham Fall 4K Fun Run",
-      "date": "11/28/2026",
-      "city": "Durham",
-      "state": "CT",
-      "zipcode": "06422",
-      "distance_mi": null,
-      "distances": [
-        "4K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Durham/DurhamFall4KFunRun",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-294347-1792236865.0212-0.bQ011b.jpg",
-      "reg_open": "T"
-    },
-    {
-      "id": 191809,
-      "name": "Second Annual Kayla Grace Rooney 5K Run/Walk",
-      "date": "11/29/2026",
-      "city": "Bronx",
-      "state": "NY",
-      "zipcode": "10471",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Bronx/kaylagracerooneyfamiliesfoundation",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-263306-1758050330.9264-0.bOYBGA.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 154739,
-      "name": "ROB'S TRAIL RUN EDITION",
-      "date": "11/29/2026",
-      "city": "Woodbury",
-      "state": "NY",
-      "zipcode": "11797",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Woodbury/ROBSTRAILRUNEDITION",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race154739-logo-0.bLkBZR.png",
-      "reg_open": "T"
     },
     {
       "id": 125732,
@@ -1710,6 +419,21 @@
       "distances": [],
       "url": "https://runsignup.com/Race/NY/NewYork/StillHereNYC",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-132301-1762193861.4068-0.bPcphf.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 221520,
+      "name": "Happy Jack's 12 Days of Jack-Mas",
+      "date": "12/01/2026",
+      "city": "Nanuet",
+      "state": "NY",
+      "zipcode": "10954",
+      "distance_mi": null,
+      "distances": [
+        "12 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/Nanuet/HappyJack12DaysOfRunning",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-299368-1795898405.5766-0.bRcZWL.jpg",
       "reg_open": "T"
     },
     {
@@ -1770,6 +494,52 @@
       ],
       "url": "https://runsignup.com/Race/NY/WappingersFalls/PeteSanfilippoHolidayRun",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-90605-1791984456.5958-0.bQZ4ni.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 51097,
+      "name": "Santa Made Me Do It",
+      "date": "12/05/2026",
+      "city": "Bethlehem",
+      "state": "CT",
+      "zipcode": "06751",
+      "distance_mi": null,
+      "distances": [
+        "5K",
+        "2 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Bethlehem/SantaMadeMeDoIt",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-57793-1777648482.0678-0.bP9mnI.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 193793,
+      "name": "Woodburrr (no Y) 1-Miler",
+      "date": "12/05/2026",
+      "city": "Woodbury",
+      "state": "CT",
+      "zipcode": "06798",
+      "distance_mi": null,
+      "distances": [
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Woodbury/WoodburrrNoY1Miler",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/img/logos/genericWebsiteLogos/running-shoe1-300px.bMjMog.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 216112,
+      "name": "Joel Barlow 5K Reindeer Run",
+      "date": "12/05/2026",
+      "city": "Redding",
+      "state": "CT",
+      "zipcode": "06896",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/CT/Redding/JoelBarlowReindeerRun",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-293137-1792004043.4799-0.bQZ8_l.jpg",
       "reg_open": "T"
     },
     {
@@ -1836,7 +606,7 @@
     },
     {
       "id": 214320,
-      "name": "Make It Amazing: Marathon 20",
+      "name": "Make It Amazing",
       "date": "12/05/2026",
       "city": "Trumbull",
       "state": "CT",
@@ -1846,52 +616,6 @@
       "url": "https://runsignup.com/Race/CT/Trumbull/MakeItAmazingMarathon",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-290945-1788363324.7573-0.bQMei8.png",
       "reg_open": "F"
-    },
-    {
-      "id": 51097,
-      "name": "Santa Made Me Do It",
-      "date": "12/05/2026",
-      "city": "Bethlehem",
-      "state": "CT",
-      "zipcode": "06751",
-      "distance_mi": null,
-      "distances": [
-        "5K",
-        "2 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Bethlehem/SantaMadeMeDoIt",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-57793-1777648482.0678-0.bP9mnI.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 193793,
-      "name": "Woodburrr (no Y) 1-Miler",
-      "date": "12/05/2026",
-      "city": "Woodbury",
-      "state": "CT",
-      "zipcode": "06798",
-      "distance_mi": null,
-      "distances": [
-        "1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Woodbury/WoodburrrNoY1Miler",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/img/logos/genericWebsiteLogos/running-shoe1-300px.bMjMog.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 216112,
-      "name": "Joel Barlow 5K Reindeer Run",
-      "date": "12/05/2026",
-      "city": "Redding",
-      "state": "CT",
-      "zipcode": "06896",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Redding/JoelBarlowReindeerRun",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-293137-1792004043.4799-0.bQZ8_l.jpg",
-      "reg_open": "T"
     },
     {
       "id": 183867,
@@ -1955,36 +679,6 @@
       "reg_open": "T"
     },
     {
-      "id": 24407,
-      "name": "Tough Cookie 8K Trail Race",
-      "date": "12/06/2026",
-      "city": "Kings Park",
-      "state": "NY",
-      "zipcode": "11754",
-      "distance_mi": null,
-      "distances": [
-        "8K"
-      ],
-      "url": "https://runsignup.com/Race/NY/KingsPark/ToughCookieTrailRace",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-31153-1794764751.099-0.bQ-E_p.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 82727,
-      "name": "Fleet Feet Poughkeepsie's 2026 Ugly Sweater Run",
-      "date": "12/06/2026",
-      "city": "Poughkeepsie",
-      "state": "NY",
-      "zipcode": "12601",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Poughkeepsie/FleetFeetPOKUglySweaterRun",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-89378-1792789394.8233-0.bQ28Us.png",
-      "reg_open": "T"
-    },
-    {
       "id": 151134,
       "name": "CLA Blue Back Mitten Run",
       "date": "12/06/2026",
@@ -2012,6 +706,36 @@
       ],
       "url": "https://runsignup.com/Race/CT/NewHaven/ChristopherMartinsChristmasRunforChildren",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race88977-logo-0.bJ96VW.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 24407,
+      "name": "Tough Cookie 8K Trail Race",
+      "date": "12/06/2026",
+      "city": "Kings Park",
+      "state": "NY",
+      "zipcode": "11754",
+      "distance_mi": null,
+      "distances": [
+        "8K"
+      ],
+      "url": "https://runsignup.com/Race/NY/KingsPark/ToughCookieTrailRace",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-31153-1794764751.099-0.bQ-E_p.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 82727,
+      "name": "Fleet Feet Poughkeepsie's 2026 Ugly Sweater Run",
+      "date": "12/06/2026",
+      "city": "Poughkeepsie",
+      "state": "NY",
+      "zipcode": "12601",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/Poughkeepsie/FleetFeetPOKUglySweaterRun",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-89378-1792789394.8233-0.bQ28Us.png",
       "reg_open": "T"
     },
     {
@@ -2097,48 +821,18 @@
       "reg_open": "F"
     },
     {
-      "id": 138902,
-      "name": "Bayport-Blue Point School District \u201cCommunity and Cocoa 5K\u201d",
+      "id": 150906,
+      "name": "9th Annual Taco Trials",
       "date": "12/12/2026",
-      "city": "Bayport",
-      "state": "NY",
-      "zipcode": "11705",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Bayport/BayportBluePointSchoolDistrictCommunityandCocoa5K",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-145471-1762525013.0346-0.bPdF9v.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 150408,
-      "name": "SRC Presents: A Backyard Ultra",
-      "date": "12/12/2026",
-      "city": "Hauppauge",
-      "state": "NY",
-      "zipcode": "11788",
-      "distance_mi": null,
-      "distances": [
-        "4.16 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/Hauppauge/SRCBackyardUltra",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-212742-1780415925.9753-0.bQhV21.jpg",
-      "reg_open": "T"
-    },
-    {
-      "id": 120667,
-      "name": "2026 Norwalk Jingle Bell 5K",
-      "date": "12/12/2026",
-      "city": "Norwalk",
+      "city": "Deep River",
       "state": "CT",
-      "zipcode": "06851",
-      "distance_mi": 8,
+      "zipcode": "06417",
+      "distance_mi": null,
       "distances": [
-        "5K"
+        "10 Miles"
       ],
-      "url": "https://runsignup.com/Race/CT/Norwalk/NorwalkJingleBell5K",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-127243-1759337533.1537-0.bO3vW9.png",
+      "url": "https://runsignup.com/Race/CT/DeepRiver/TacoTrials",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-213303-1730941570.8794-0.bNlbkc.jpg",
       "reg_open": "T"
     },
     {
@@ -2172,66 +866,48 @@
       "reg_open": "T"
     },
     {
-      "id": 150906,
-      "name": "9th Annual Taco Trials",
+      "id": 120667,
+      "name": "2026 Norwalk Jingle Bell 5K",
       "date": "12/12/2026",
-      "city": "Deep River",
+      "city": "Norwalk",
       "state": "CT",
-      "zipcode": "06417",
-      "distance_mi": null,
-      "distances": [
-        "10 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/DeepRiver/TacoTrials",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-213303-1730941570.8794-0.bNlbkc.jpg",
-      "reg_open": "T"
-    },
-    {
-      "id": 5354,
-      "name": "The Holiday Run & Walk For Toys",
-      "date": "12/13/2026",
-      "city": "Stratford",
-      "state": "CT",
-      "zipcode": "06615",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Stratford/TheHoliday5kRunForToys",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race5354-logo-0.bLrvTk.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 155287,
-      "name": "Feeding 500 Holiday Hustle",
-      "date": "12/13/2026",
-      "city": "Wilton",
-      "state": "CT",
-      "zipcode": "06897",
+      "zipcode": "06851",
       "distance_mi": 8,
       "distances": [
         "5K"
       ],
-      "url": "https://runsignup.com/Race/CT/Wilton/Feeding500HolidayHustle",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/img/logos/genericWebsiteLogos/running-shoe-300px.bMjMog.png",
+      "url": "https://runsignup.com/Race/CT/Norwalk/NorwalkJingleBell5K",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-127243-1759337533.1537-0.bO3vW9.png",
       "reg_open": "T"
     },
     {
-      "id": 217485,
-      "name": "Eight Crazy Hours",
-      "date": "12/13/2026",
-      "city": "Rochelle Park",
-      "state": "NJ",
-      "zipcode": "07662",
+      "id": 138902,
+      "name": "Bayport-Blue Point School District \u201cCommunity and Cocoa 5K\u201d",
+      "date": "12/12/2026",
+      "city": "Bayport",
+      "state": "NY",
+      "zipcode": "11705",
       "distance_mi": null,
       "distances": [
-        "2 Miles",
-        "5K",
-        "10K",
-        "13.1 Miles"
+        "5K"
       ],
-      "url": "https://runsignup.com/Race/NJ/RochellePark/EightCrazyHours",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-294782-1792766579.1387-0.bQ23jZ.jpg",
+      "url": "https://runsignup.com/Race/NY/Bayport/BayportBluePointSchoolDistrictCommunityandCocoa5K",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-145471-1762525013.0346-0.bPdF9v.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 150408,
+      "name": "SRC Presents: A Backyard Ultra",
+      "date": "12/12/2026",
+      "city": "Hauppauge",
+      "state": "NY",
+      "zipcode": "11788",
+      "distance_mi": null,
+      "distances": [
+        "4.16 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/Hauppauge/SRCBackyardUltra",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-212742-1780415925.9753-0.bQhV21.jpg",
       "reg_open": "T"
     },
     {
@@ -2281,16 +957,51 @@
       "reg_open": "T"
     },
     {
-      "id": 220857,
-      "name": "Run PB Member Holiday Party",
-      "date": "12/16/2026",
-      "city": "Peekskill",
-      "state": "NY",
-      "zipcode": "10566",
+      "id": 217485,
+      "name": "Eight Crazy Hours",
+      "date": "12/13/2026",
+      "city": "Rochelle Park",
+      "state": "NJ",
+      "zipcode": "07662",
       "distance_mi": null,
-      "distances": [],
-      "url": "https://runsignup.com/Race/NY/Peekskill/MemberHolidayParty",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-298568-1794956442.1629-0.bQ_nYA.png",
+      "distances": [
+        "2 Miles",
+        "5K",
+        "10K",
+        "13.1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NJ/RochellePark/EightCrazyHours",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-294782-1792766579.1387-0.bQ23jZ.jpg",
+      "reg_open": "T"
+    },
+    {
+      "id": 5354,
+      "name": "The Holiday Run & Walk For Toys",
+      "date": "12/13/2026",
+      "city": "Stratford",
+      "state": "CT",
+      "zipcode": "06615",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/CT/Stratford/TheHoliday5kRunForToys",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race5354-logo-0.bLrvTk.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 155287,
+      "name": "Feeding 500 Holiday Hustle",
+      "date": "12/13/2026",
+      "city": "Wilton",
+      "state": "CT",
+      "zipcode": "06897",
+      "distance_mi": 8,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/CT/Wilton/Feeding500HolidayHustle",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/img/logos/genericWebsiteLogos/running-shoe-300px.bMjMog.png",
       "reg_open": "T"
     },
     {
@@ -2307,19 +1018,17 @@
       "reg_open": "T"
     },
     {
-      "id": 199265,
-      "name": "Frosty Forest 5k",
-      "date": "12/19/2026",
-      "city": "Stratford",
-      "state": "CT",
-      "zipcode": "06614",
-      "distance_mi": 8,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Stratford/FrostyForest5k",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-272258-1768585909.5516-0.bPANQ1.png",
-      "reg_open": "F"
+      "id": 220857,
+      "name": "Run PB Member Holiday Party",
+      "date": "12/16/2026",
+      "city": "Peekskill",
+      "state": "NY",
+      "zipcode": "10566",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/NY/Peekskill/MemberHolidayParty",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-298568-1794956442.1629-0.bQ_nYA.png",
+      "reg_open": "T"
     },
     {
       "id": 122559,
@@ -2336,6 +1045,21 @@
       "url": "https://runsignup.com/Race/CT/NewCanaan/NewCanaanSantaRun",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race122559-logo-0.bHQx11.png",
       "reg_open": "T"
+    },
+    {
+      "id": 199265,
+      "name": "Frosty Forest 5k",
+      "date": "12/19/2026",
+      "city": "Stratford",
+      "state": "CT",
+      "zipcode": "06614",
+      "distance_mi": 8,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/CT/Stratford/FrostyForest5k",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-272258-1768585909.5516-0.bPANQ1.png",
+      "reg_open": "F"
     },
     {
       "id": 221093,
@@ -2383,7 +1107,7 @@
       ],
       "url": "https://runsignup.com/Race/NY/NewYorkCity/AMerryChristmasRun5K10KNYC1226",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-279513-1787706431.0272-0.bQJJW_.png",
-      "reg_open": "T"
+      "reg_open": "F"
     },
     {
       "id": 208011,
@@ -2401,7 +1125,7 @@
       ],
       "url": "https://runsignup.com/Race/NY/NewYorkCity/NewYearSRun5K10KNYC1226",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-270821-1768499994.8115-0.bPAsSA.png",
-      "reg_open": "T"
+      "reg_open": "F"
     },
     {
       "id": 204961,
@@ -2556,6 +1280,21 @@
       "url": "https://runsignup.com/Race/NJ/FairLawn/1stDay5K",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race13880-scaled-logo-0.bysYoP.png",
       "reg_open": "T"
+    },
+    {
+      "id": 221515,
+      "name": "Virtual New Year's Day Run - New York",
+      "date": "01/01/2027",
+      "city": "New York",
+      "state": "NY",
+      "zipcode": "10001",
+      "distance_mi": 47,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYork/VirtualNewYearSDayRunNewYork",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-299362-1795899137.1159-0.bRcZ8b.png",
+      "reg_open": "F"
     },
     {
       "id": 66867,
@@ -2718,6 +1457,19 @@
       "reg_open": "T"
     },
     {
+      "id": 104993,
+      "name": "EDRRC - Frozen Looper",
+      "date": "01/17/2027",
+      "city": "Pawling",
+      "state": "NY",
+      "zipcode": "12564",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/NY/Pawling/FrozenLooper",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-111633-1765049589.2954-0.bPnit1.jpg",
+      "reg_open": "T"
+    },
+    {
       "id": 209504,
       "name": "Coffee Lovers Run NYC",
       "date": "01/30/2027",
@@ -2854,7 +1606,7 @@
       ],
       "url": "https://runsignup.com/Race/CT/Litchfield/SweetheartRunWalk",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-146523-1795444766.8172-0.bRbfaE.png",
-      "reg_open": "F"
+      "reg_open": "T"
     },
     {
       "id": 149568,
@@ -3108,6 +1860,1269 @@
       "url": "https://runsignup.com/Race/CT/Essex/CatchALeprechaun5K",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race66589-logo-0.bLUgkO.png",
       "reg_open": "F"
+    },
+    {
+      "id": 55144,
+      "name": "Fallen Comrades Half Marathon",
+      "date": "03/14/2027",
+      "city": "West Point",
+      "state": "NY",
+      "zipcode": "10996",
+      "distance_mi": null,
+      "distances": [
+        "13.1 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/WestPoint/FallenComradesHalfMarathon",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-61829-1795055554.6096-0.bQ_L_c.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 124976,
+      "name": "EDRRC -  St. Patrick's 5K Run/Walk",
+      "date": "03/14/2027",
+      "city": "Dover Plains",
+      "state": "NY",
+      "zipcode": "12522",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/DoverPlains/EasternDutchessRoadRunnersClubStPatricks5KRunWalk",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-131545-1795480179.4824-0.bRbnPZ.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 57486,
+      "name": "40th Annual March Classic Duathlon",
+      "date": "03/14/2027",
+      "city": "New York",
+      "state": "NY",
+      "zipcode": "10021",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/NY/NewYork/MarchClassicDuathlon",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-64168-1795398296.8057-0.bRa5Qy.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 211557,
+      "name": "Sunrise Marathon 5K/10K/13.1 NYC",
+      "date": "03/20/2027",
+      "city": "New York City",
+      "state": "NY",
+      "zipcode": "10001",
+      "distance_mi": 47,
+      "distances": [
+        "5K",
+        "10K",
+        "13.1 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYorkCity/SunriseMarathon5K10KNYC320",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-287603-1792478118.9716-0.bQ1WUM.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 212767,
+      "name": "St. Paddy's Day Lucky Run 5K/10K/13.1 NYC",
+      "date": "03/20/2027",
+      "city": "New York City",
+      "state": "NY",
+      "zipcode": "10001",
+      "distance_mi": 47,
+      "distances": [
+        "5K",
+        "10K",
+        "13.1 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYorkCity/StPaddySDayLuckyRun5K10KNYC0320",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-289118-1787842121.4186-0.bQKe5j.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 139885,
+      "name": "Project 13.1",
+      "date": "03/20/2027",
+      "city": "Congers",
+      "state": "NY",
+      "zipcode": "10920",
+      "distance_mi": null,
+      "distances": [
+        "13.1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/Congers/Project131",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-146454-1730215531.4781-0.bNip5R.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 138988,
+      "name": "Shamrock Run & Walk",
+      "date": "03/20/2027",
+      "city": "Bristol",
+      "state": "CT",
+      "zipcode": "06010",
+      "distance_mi": null,
+      "distances": [
+        "1K",
+        "2 Miles",
+        "5 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Bristol/ShamrockRunandWalk",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race138988-logo-0.bJBuEG.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 125725,
+      "name": "Leprechaun Leap at Walnut Beach",
+      "date": "03/20/2027",
+      "city": "Milford",
+      "state": "CT",
+      "zipcode": "06460",
+      "distance_mi": 12,
+      "distances": [],
+      "url": "https://runsignup.com/Race/CT/Milford/LeprechaunLeapatWalnutBeach",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-132294-1736962656.3326-0.bNH_jG.jpg",
+      "reg_open": "T"
+    },
+    {
+      "id": 64651,
+      "name": "Daisy Dash 5K",
+      "date": "03/20/2027",
+      "city": "Westbrook",
+      "state": "CT",
+      "zipcode": "06498",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/CT/Westbrook/DaisyDash5KCT",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race64651-logo-0.bDSpqy.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 191016,
+      "name": "Ospreys Dominion Wine Run 5k",
+      "date": "03/20/2027",
+      "city": "Peconic",
+      "state": "NY",
+      "zipcode": "11958",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/Peconic/OspreysDominionWineRun5k",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race126613-scaled-logo-0.bMitV9.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 220804,
+      "name": "United Airlines NYC Half Semper Fi & America's Fund Team",
+      "date": "03/21/2027",
+      "city": "New York",
+      "state": "NY",
+      "zipcode": "10019",
+      "distance_mi": null,
+      "distances": [
+        "26.2 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYork/UnitedAirlinesNYCHalfSemperFiAmericaSFundTeam",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-269365-1771504908.6568-0.bPLWum.jpg",
+      "reg_open": "T"
+    },
+    {
+      "id": 42476,
+      "name": "Annual Johnny's Jog for Charity 5K - Blue Back Square, West Hartford",
+      "date": "03/21/2027",
+      "city": "West Hartford",
+      "state": "CT",
+      "zipcode": "06107",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/CT/WestHartford/JohnnysJog5K",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race42476-logo-0.bJWcWE.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 173247,
+      "name": "LivFree 24 Hour Hockey Marathon - Connecticut",
+      "date": "03/26/2027",
+      "city": "Fairfield",
+      "state": "CT",
+      "zipcode": "06825",
+      "distance_mi": 0,
+      "distances": [],
+      "url": "https://runsignup.com/Race/CT/Fairfield/LivFreeSHourAdultHockeyMarathon",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-240494-1787856909.6848-0.bQKiGn.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 200337,
+      "name": "Winter Series-Jose's Jog",
+      "date": "03/27/2027",
+      "city": "Wolcott",
+      "state": "CT",
+      "zipcode": "06716",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/CT/Wolcott/JoseJog",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-273557-1769900425.9606-0.bPFOMj.jpg",
+      "reg_open": "F"
+    },
+    {
+      "id": 216995,
+      "name": "Charity Cooperative Nassau County 5k",
+      "date": "03/27/2027",
+      "city": "East Meadow",
+      "state": "NY",
+      "zipcode": "11554",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/EastMeadow/CharityCooperativeNassauCounty5k",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-294221-1792077596.1189-0.bQ0o8C.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 220705,
+      "name": "2027 Sleepy Hollow Half Marathon",
+      "date": "03/27/2027",
+      "city": "Sleepy Hollow",
+      "state": "NY",
+      "zipcode": "10591",
+      "distance_mi": null,
+      "distances": [
+        "13.1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/SleepyHollow/2027SleepyHollowHalfMarathon",
+      "logo": "",
+      "reg_open": "T"
+    },
+    {
+      "id": 188151,
+      "name": "The Micro: Breaking 3",
+      "date": "03/27/2027",
+      "city": "Valley Cottage",
+      "state": "NY",
+      "zipcode": "10989",
+      "distance_mi": null,
+      "distances": [
+        "26.2 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/ValleyCottage/McKirdyMicroRaceSeries",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-259019-1771807617.6923-0.bPM6ob.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 70519,
+      "name": "Triathlon Clinic",
+      "date": "03/27/2027",
+      "city": "East Meadow",
+      "state": "NY",
+      "zipcode": "11554",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/NY/EastMeadow/MMMClinic",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race70519-logo-0.bGvIuc.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 212960,
+      "name": "Always Hope Easter Run NYC",
+      "date": "03/27/2027",
+      "city": "New York City",
+      "state": "NY",
+      "zipcode": "10001",
+      "distance_mi": 47,
+      "distances": [
+        "5K",
+        "10K",
+        "13.1 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYorkCity/AlwaysHopeEasterRunNYC0327",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-289332-1787896472.476-0.bQKsky.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 214204,
+      "name": "SuperHeroes Run NYC",
+      "date": "03/27/2027",
+      "city": "New York City",
+      "state": "NY",
+      "zipcode": "10001",
+      "distance_mi": 47,
+      "distances": [
+        "5K",
+        "10K",
+        "13.1 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYorkCity/SuperHeroesRunNYC",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-289812-1788145718.0619-0.bQLpa2.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 212961,
+      "name": "Always Hope Easter Run NYC Central",
+      "date": "03/27/2027",
+      "city": "New York City",
+      "state": "NY",
+      "zipcode": "10025",
+      "distance_mi": null,
+      "distances": [
+        "5K",
+        "10K",
+        "13.1 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYorkCity/AlwaysHopeEasterRunNYCCentral0327",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-289333-1787921360.6653-0.bQKypq.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 214205,
+      "name": "SuperHeroes Run NYC Central",
+      "date": "03/27/2027",
+      "city": "New York City",
+      "state": "NY",
+      "zipcode": "10025",
+      "distance_mi": null,
+      "distances": [
+        "5K",
+        "10K",
+        "13.1 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYorkCity/SuperHeroesRunNYCCentral",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-289812-1788145718.0619-0.bQLpa2.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 189437,
+      "name": "The Micro: micrOTQ",
+      "date": "03/28/2027",
+      "city": "Valley Cottage",
+      "state": "NY",
+      "zipcode": "10989",
+      "distance_mi": null,
+      "distances": [
+        "26.2 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/ValleyCottage/MicrOTQ",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-260517-1783502272.4362-0.bQtHxa.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 196197,
+      "name": "The Queens Spring Half, 10K, and 5K",
+      "date": "03/28/2027",
+      "city": "Corona",
+      "state": "NY",
+      "zipcode": "11368",
+      "distance_mi": null,
+      "distances": [
+        "13.1 Miles",
+        "10K",
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/Corona/TheQueensSpringHalf10KAnd5K",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-268597-1795204476.5706-0.bRakv8.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 209832,
+      "name": "Big Bear SquaTCh North",
+      "date": "04/03/2027",
+      "city": "Bear Mountain",
+      "state": "NY",
+      "zipcode": "10911",
+      "distance_mi": null,
+      "distances": [
+        "13.1 Miles",
+        "10K",
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/BearMountain/BigBearSquaTChNorth",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-285507-1785882685.6439-0.bQCMG9.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 58423,
+      "name": "John Jay Community Trail Race",
+      "date": "04/04/2027",
+      "city": "Cross River",
+      "state": "NY",
+      "zipcode": "10518",
+      "distance_mi": null,
+      "distances": [
+        "5K",
+        "4K",
+        "200m"
+      ],
+      "url": "https://runsignup.com/Race/NY/CrossRiver/JohnJayCommunityTrailRace",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race58423-logo-0.bC_L09.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 160951,
+      "name": "Virtual Run Like A Mother 5k & Kids 1 Mile",
+      "date": "04/06/2027",
+      "city": "Ridgefield",
+      "state": "CT",
+      "zipcode": "06877",
+      "distance_mi": null,
+      "distances": [
+        "3.1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Ridgefield/VirtualRunLikeAMother5k",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race160951-logo-0.bL2l_F.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 124568,
+      "name": "THE SOUNDVIEW 5K presented by RTBX",
+      "date": "04/10/2027",
+      "city": "Bronx",
+      "state": "NY",
+      "zipcode": "10473",
+      "distance_mi": null,
+      "distances": [
+        "5000m",
+        "10K",
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/Bronx/Soundview5k",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race124568-logo-0.bIhznD.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 205072,
+      "name": "JCOBANY 5K Fun Run",
+      "date": "04/10/2027",
+      "city": "Woodhaven",
+      "state": "NY",
+      "zipcode": "11421",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/Woodhaven/JCOBANY5K",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-279643-1775485318.8204-0.bP08gg.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 26201,
+      "name": "Hartford Track Club Quarter Marathon",
+      "date": "04/10/2027",
+      "city": "West Hartford",
+      "state": "CT",
+      "zipcode": "06107",
+      "distance_mi": null,
+      "distances": [
+        "6.55 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/WestHartford/GreaterHartford14Marathon",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-32946-1738715664.6908-0.bNORiq.jpg",
+      "reg_open": "F"
+    },
+    {
+      "id": 26596,
+      "name": "CEDAR CREEK SPRING DUATHLON",
+      "date": "04/10/2027",
+      "city": "Seaford",
+      "state": "NY",
+      "zipcode": "11783",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/NY/Seaford/CedarCreekParkSpringDuathlon",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race26596-scaled-logo-0.bys1DH.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 211426,
+      "name": "Sloth Run 5K/10K/13.1 NYC",
+      "date": "04/10/2027",
+      "city": "New York City",
+      "state": "NY",
+      "zipcode": "10001",
+      "distance_mi": 47,
+      "distances": [
+        "5K",
+        "10K",
+        "13.1 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYorkCity/RunForBagels5K10KNYC",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-287446-1787925756.7813-0.bQKzt8.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 215471,
+      "name": "Run for PB&J 5k/10k/13.1 NYC",
+      "date": "04/10/2027",
+      "city": "New York City",
+      "state": "NY",
+      "zipcode": "10001",
+      "distance_mi": 47,
+      "distances": [
+        "5K",
+        "10K",
+        "13.1 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYorkCity/RunForPBJ5k10kNYC0410",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-289806-1788171259.0914-0.bQLvp7.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 69158,
+      "name": "Ion Bank Cheshire Road Races",
+      "date": "04/11/2027",
+      "city": "Cheshire",
+      "state": "CT",
+      "zipcode": "06410",
+      "distance_mi": 32,
+      "distances": [
+        "13.1 Miles",
+        "5K",
+        "0.5 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Cheshire/CheshireHalfMarathon5K",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race69158-logo-0.bFAmCJ.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 158052,
+      "name": "Farm & Forest All- Terrain 5K & Hog Wild Kids Fun Run",
+      "date": "04/11/2027",
+      "city": "Stamford",
+      "state": "CT",
+      "zipcode": "06903",
+      "distance_mi": null,
+      "distances": [
+        "3.1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Stamford/FarmForestAllTerrain5K",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-221689-1776102335.8894-0.bP3sU_.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 85486,
+      "name": "Millbrook Marathon presented by the EDRRC",
+      "date": "04/11/2027",
+      "city": "Millbrook",
+      "state": "NY",
+      "zipcode": "12545",
+      "distance_mi": null,
+      "distances": [
+        "26.2 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/Millbrook/MillbrookMarathon",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-92137-1731348148.7306-0.bNmKA0.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 218976,
+      "name": "Charity Cooperative North Jersey 5k",
+      "date": "04/17/2027",
+      "city": "Ridgefield Park",
+      "state": "NJ",
+      "zipcode": "07660",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NJ/RidgefieldPark/CharityCooperativeNorthJersey5k",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-294221-1792077596.1189-0.bQ0o8C.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 170341,
+      "name": "NYC 50k - Stair Set of Doom Ultra",
+      "date": "04/17/2027",
+      "city": "Bronx",
+      "state": "NY",
+      "zipcode": "10471",
+      "distance_mi": null,
+      "distances": [
+        "33.5 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/Bronx/StairSetOfDoomNYC",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-236993-1754937844.4835-0.bOMJN0.jpg",
+      "reg_open": "T"
+    },
+    {
+      "id": 199218,
+      "name": "Try the Trail",
+      "date": "04/18/2027",
+      "city": "Katonah",
+      "state": "NY",
+      "zipcode": "10536",
+      "distance_mi": null,
+      "distances": [
+        "0.5 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/Katonah/TryTheTrail",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-272208-1768522266.9095-0.bPAyiA.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 54915,
+      "name": "Mini MightyMan Triathlon presented by Cohen Children's Medical Center",
+      "date": "04/18/2027",
+      "city": "East Meadow",
+      "state": "NY",
+      "zipcode": "11554",
+      "distance_mi": null,
+      "distances": [
+        "8.25 Miles",
+        "6.25 Miles",
+        "8 Miles",
+        "2.31 Miles",
+        "2.62 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/EastMeadow/MiniMightyManTriathlon",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race54915-logo-0.bLrsyZ.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 218977,
+      "name": "Charity Cooperative Suffolk County 5k",
+      "date": "04/18/2027",
+      "city": "Smithtown",
+      "state": "NY",
+      "zipcode": "11788",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/Smithtown/CharityCooperativeSuffolkCounty5k",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-294221-1792077596.1189-0.bQ0o8C.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 206175,
+      "name": "Stamford Run Club 5k/10k/Half Marathon 2026",
+      "date": "04/18/2027",
+      "city": "Stamford",
+      "state": "CT",
+      "zipcode": "06901",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/CT/Stamford/StamfordRunClub5k10kHalfMarathon",
+      "logo": "",
+      "reg_open": "F"
+    },
+    {
+      "id": 217246,
+      "name": "Monroe Mad Dash",
+      "date": "04/24/2027",
+      "city": "Monroe",
+      "state": "CT",
+      "zipcode": "06468",
+      "distance_mi": 16,
+      "distances": [
+        "3.1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Monroe/MonroeMadDash",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-294503-1794589693.9578-0.bQ90p9.jpg",
+      "reg_open": "T"
+    },
+    {
+      "id": 211457,
+      "name": "Coffee Lovers Run NYC",
+      "date": "04/24/2027",
+      "city": "New York City",
+      "state": "NY",
+      "zipcode": "10001",
+      "distance_mi": 47,
+      "distances": [
+        "5K",
+        "10K",
+        "13.1 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYorkCity/CoffeeLoverRunNYC0424",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-287478-1787972062.3853-0.bQKKNE.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 214323,
+      "name": "Run for Donuts NYC",
+      "date": "04/24/2027",
+      "city": "New York City",
+      "state": "NY",
+      "zipcode": "10001",
+      "distance_mi": 47,
+      "distances": [
+        "5K",
+        "10K",
+        "13.1 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYorkCity/RunForDonutNYC0424",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-288677-1788173151.7858-0.bQLvTF.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 211458,
+      "name": "Coffee Lovers Run NYC Central",
+      "date": "04/24/2027",
+      "city": "New York City",
+      "state": "NY",
+      "zipcode": "10025",
+      "distance_mi": null,
+      "distances": [
+        "5K",
+        "10K",
+        "13.1 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYorkCity/CoffeeLoverRunNYCCentral0424",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-287479-1787972316.4194-0.bQKKRC.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 214324,
+      "name": "Run for Donuts NYC Central",
+      "date": "04/24/2027",
+      "city": "New York City",
+      "state": "NY",
+      "zipcode": "10025",
+      "distance_mi": null,
+      "distances": [
+        "5K",
+        "10K",
+        "13.1 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYorkCity/RunForDonutNYCCentral0424",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-288677-1788173151.7858-0.bQLvTF.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 71591,
+      "name": "2027 Deer Lake 5 Mile Trail Run & Kids 1 Mile Trail Run",
+      "date": "04/25/2027",
+      "city": "Killingworth",
+      "state": "CT",
+      "zipcode": "06419",
+      "distance_mi": null,
+      "distances": [
+        "5 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Killingworth/DeerLakeTrailRun",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-78255-1762476206.3142-0.bPducU.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 5968,
+      "name": "Leatherman's Loop",
+      "date": "04/25/2027",
+      "city": "Cross River",
+      "state": "NY",
+      "zipcode": "10518",
+      "distance_mi": null,
+      "distances": [
+        "10K"
+      ],
+      "url": "https://runsignup.com/Race/NY/CrossRiver/LeathermansLoop",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race5968-scaled-logo-0.bysUXM.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 195038,
+      "name": "Minute Man Race",
+      "date": "04/25/2027",
+      "city": "Westport",
+      "state": "CT",
+      "zipcode": "06880",
+      "distance_mi": 5,
+      "distances": [
+        "10K",
+        "5K",
+        "1K"
+      ],
+      "url": "https://runsignup.com/Race/CT/Westport/MinuteManRace",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-267194-1768342630.0846-0.bPzSrM.jpg",
+      "reg_open": "T"
+    },
+    {
+      "id": 198438,
+      "name": "SRC 5k, 10k, Half Marathon",
+      "date": "04/25/2027",
+      "city": "Stamford",
+      "state": "CT",
+      "zipcode": "06901",
+      "distance_mi": null,
+      "distances": [
+        "5K",
+        "10K",
+        "13.1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Stamford/SRC5k10kHalfMarathon",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-271237-1770081768.3746-0.bPGu3O.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 202463,
+      "name": "CUIMC Team Relay Marathon",
+      "date": "04/27/2027",
+      "city": "New York",
+      "state": "NY",
+      "zipcode": "10032",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/NY/NewYork/CUIMCTeamRelayMarathon",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-276529-1773068383.8016-0.bPRUbF.jpg",
+      "reg_open": "F"
+    },
+    {
+      "id": 218375,
+      "name": "TRR at the Armory Marathon Relay",
+      "date": "04/27/2027",
+      "city": "New York",
+      "state": "NY",
+      "zipcode": "10032",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/NY/NewYork/ArmoryMarathonRelay",
+      "logo": "",
+      "reg_open": "T"
+    },
+    {
+      "id": 188064,
+      "name": "AIR Miles for Audio Creators: Run. Walk. Advocate",
+      "date": "04/28/2027",
+      "city": "New York",
+      "state": "NY",
+      "zipcode": "10018",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYork/airmilespublicmedia",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-258911-1773100193.9684-0.bPR1YH.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 147390,
+      "name": "NYC Race of Hope",
+      "date": "05/01/2027",
+      "city": "New York",
+      "state": "NY",
+      "zipcode": "10026",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYork/NYCTeenRaceofHope",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-209249-1766426077.1073-0.bPsyxD.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 70412,
+      "name": "Run the Bronx",
+      "date": "05/01/2027",
+      "city": "Bronx",
+      "state": "NY",
+      "zipcode": "10453",
+      "distance_mi": null,
+      "distances": [
+        "5K",
+        "10K",
+        "2 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/Bronx/RunTheBronx",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-77076-1793015014.4159-0.bQ3ZZM.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 144735,
+      "name": "VCP50k",
+      "date": "05/01/2027",
+      "city": "Bronx",
+      "state": "NY",
+      "zipcode": "10471",
+      "distance_mi": null,
+      "distances": [
+        "50K"
+      ],
+      "url": "https://runsignup.com/Race/NY/Bronx/VCP50k",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-206125-1764998373.8727-0.bPm7ZL.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 214852,
+      "name": "Caribbean Disaster Fund Unity Walk/Run",
+      "date": "05/01/2027",
+      "city": "East Meadow",
+      "state": "NY",
+      "zipcode": "11554",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/EastMeadow/CaribbeanDisasterFundUnityWalkRun",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-291589-1789088404.1488-0.bQO1ku.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 196201,
+      "name": "THE NYC SPRING 10K and 5K",
+      "date": "05/02/2027",
+      "city": "New York",
+      "state": "NY",
+      "zipcode": "10024",
+      "distance_mi": null,
+      "distances": [
+        "10K",
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYork/THENYCSPRING10Kand5K",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-268601-1764207385.7788-0.bPj6Sz.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 177384,
+      "name": "Mount Archer Trail Race",
+      "date": "05/02/2027",
+      "city": "Lyme",
+      "state": "CT",
+      "zipcode": "06371",
+      "distance_mi": null,
+      "distances": [
+        "9.2 Miles",
+        "3 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Lyme/MountArcherTrailRace",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-245554-1742765236.7123-0.bN4hY0.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 110444,
+      "name": "Miles For Margaritas",
+      "date": "05/02/2027",
+      "city": "Stratford",
+      "state": "CT",
+      "zipcode": "06615",
+      "distance_mi": null,
+      "distances": [
+        "5K",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Stratford/TheLittlePubMargaritaRunWalk",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race110444-logo-0.bGFzzh.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 180651,
+      "name": "Stony Point PAL Color Run/Walk 5K & Family Fun Event!",
+      "date": "05/02/2027",
+      "city": "Stony Point",
+      "state": "NY",
+      "zipcode": "10980",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/StonyPoint/StonyPointPALColorRunWalk5K",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-249740-1741458446.2053-0.bNZiWo.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 144666,
+      "name": "Loucks Masters Mile",
+      "date": "05/06/2027",
+      "city": "White Plains",
+      "state": "NY",
+      "zipcode": "10605",
+      "distance_mi": null,
+      "distances": [
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/WhitePlains/LoucksMastersMile",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race144666-logo-0.bKdZdc.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 133181,
+      "name": "The Charlie Goldberger Loucks 5K Presented by The Loucks Games and The White Plains Rotary",
+      "date": "05/08/2027",
+      "city": "White Plains",
+      "state": "NY",
+      "zipcode": "10605",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/WhitePlains/TheCharlieGoldbergerLoucks5K",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-139750-1730488437.9711-0.bNjsH1.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 110045,
+      "name": "Sri Chinmoy 5K, Half-Marathon & Relay (May)",
+      "date": "05/08/2027",
+      "city": "New York",
+      "state": "NY",
+      "zipcode": "11375",
+      "distance_mi": null,
+      "distances": [
+        "13.1 Miles",
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYork/SriChinmoyHalfMarathonMay",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race110045-scaled-logo-0.bMitp6.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 214942,
+      "name": "Run for Chocolate 5k/10k/13.1 NYC",
+      "date": "05/08/2027",
+      "city": "New York City",
+      "state": "NY",
+      "zipcode": "10001",
+      "distance_mi": 47,
+      "distances": [
+        "5K",
+        "10K",
+        "13.1 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYorkCity/RunForChocolate5k10kNYC0508",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-288679-1787647600.4012-0.bQJvzW.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 218978,
+      "name": "Charity Cooperative Hartford 5k",
+      "date": "05/08/2027",
+      "city": "Hartford",
+      "state": "CT",
+      "zipcode": "06103",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/CT/Hartford/CharityCooperativeHartford5k",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-294221-1792077596.1189-0.bQ0o8C.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 122144,
+      "name": "\u00a0Run Like a Mother 5K and Kid's 1-Mile 2027",
+      "date": "05/09/2027",
+      "city": "Ridgefield",
+      "state": "CT",
+      "zipcode": "06877",
+      "distance_mi": null,
+      "distances": [
+        "3.1 Miles",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Ridgefield/RunLikeaMotherRidgefield",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race122144-logo-0.bHNvwM.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 218980,
+      "name": "Charity Cooperative Fairfield County 5k",
+      "date": "05/09/2027",
+      "city": "Westport",
+      "state": "CT",
+      "zipcode": "06880",
+      "distance_mi": 5,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/CT/Westport/CharityCooperativeFairfieldCounty5k",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-294221-1792077596.1189-0.bQ0o8C.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 54919,
+      "name": "Mighty Mother's Day Du and Time Trial",
+      "date": "05/09/2027",
+      "city": "East Islip",
+      "state": "NY",
+      "zipcode": "11730",
+      "distance_mi": null,
+      "distances": [
+        "10.5 Miles",
+        "14.1 Miles",
+        "3 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/EastIslip/MothersDayDuathlon",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race54919-logo-0.bEvUHM.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 3331,
+      "name": "Rubin Run",
+      "date": "05/09/2027",
+      "city": "Tenafly",
+      "state": "NJ",
+      "zipcode": "07670",
+      "distance_mi": null,
+      "distances": [
+        "10K",
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NJ/Tenafly/RubinRun",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-10243-1772660636.3959-0.bPQkEC.jpg",
+      "reg_open": "T"
+    },
+    {
+      "id": 44157,
+      "name": "Stamford Boys & Girls Club Corporate 5K at Mill River Park",
+      "date": "05/13/2027",
+      "city": "Stamford",
+      "state": "CT",
+      "zipcode": "06901",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/CT/Stamford/BoysGirlsClubCorporate5K",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race44157-logo-0.bKgleh.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 172978,
+      "name": "RESERVOIR RUSH",
+      "date": "05/15/2027",
+      "city": "Moodus",
+      "state": "CT",
+      "zipcode": "06469",
+      "distance_mi": null,
+      "distances": [
+        "5K",
+        "440 Yards"
+      ],
+      "url": "https://runsignup.com/Race/CT/Moodus/RESERVOIRRUSH",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-240177-1760993275.7345-0.bO9P_7.jpg",
+      "reg_open": "T"
+    },
+    {
+      "id": 201614,
+      "name": "3rd Annual Camp Mountain Laurel - Color Run & Trail Run",
+      "date": "05/15/2027",
+      "city": "Hamden",
+      "state": "CT",
+      "zipcode": "06518",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/CT/Hamden/CMLAnnualColorRunTrailRun",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-275489-1771600256.4179-0.bPMhMa.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 126613,
+      "name": "Millbrook Vineyards Wine Run 5k",
+      "date": "05/15/2027",
+      "city": "Millbrook",
+      "state": "NY",
+      "zipcode": "12545",
+      "distance_mi": null,
+      "distances": [
+        "5K",
+        "1.5 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/Millbrook/MillbrookVineyardsWineRun5k",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race126613-scaled-logo-0.bMitV9.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 200329,
+      "name": "Your Way 5k - Ella Rose Foundation",
+      "date": "05/15/2027",
+      "city": "New Windsor",
+      "state": "NY",
+      "zipcode": "12553",
+      "distance_mi": null,
+      "distances": [
+        "3.1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewWindsor/ERFYourWay5k",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-273543-1769892736.0035-0.bPFMUa.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 128914,
+      "name": "2026 Rossiter Run 5K Race and Fun Run/Walk",
+      "date": "05/16/2027",
+      "city": "Washington Depot",
+      "state": "CT",
+      "zipcode": "06794",
+      "distance_mi": null,
+      "distances": [
+        "3.1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/WashingtonDepot/RossiterRun",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race128914-logo-0.bLVtBv.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 125445,
+      "name": "BCSD Elementary Bike Run",
+      "date": "05/16/2027",
+      "city": "Bedford",
+      "state": "NY",
+      "zipcode": "10506",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/NY/Bedford/BCSDElementaryBikeRun",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-132014-1771351785.1708-0.bPLk7P.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 215858,
+      "name": "4th Semi-Annual Any Drink Mile",
+      "date": "05/21/2027",
+      "city": "Brooklyn",
+      "state": "NY",
+      "zipcode": "11222",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/NY/Brooklyn/TheRdSemiAnnualAnyDrinkMile",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/img/logos/genericWebsiteLogos/running-shoe1-300px.bMjMog.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 193077,
+      "name": "Moonlight 5K",
+      "date": "05/21/2027",
+      "city": "New Milford",
+      "state": "CT",
+      "zipcode": "06776",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/CT/NewMilford/Moonlight5KNewMilford",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-264705-1773352662.0038-0.bPSZBw.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 124346,
+      "name": "Miles4Marcus",
+      "date": "05/22/2027",
+      "city": "Mahwah",
+      "state": "NJ",
+      "zipcode": "07430",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/NJ/Mahwah/Miles4Marcus",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race124346-logo-0.bH6FYP.png",
+      "reg_open": "T"
     }
   ]
 }
