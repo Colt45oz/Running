@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T02:10:14Z",
+  "generated": "2026-12-15T05:51:08Z",
   "zipcode": "06825",
   "radius_mi": 50,
   "count": 200,
@@ -166,32 +166,6 @@
       "reg_open": "F"
     },
     {
-      "id": 125304,
-      "name": "Weekend Group Runs At Rockland Lake",
-      "date": "01/04/2026",
-      "city": "Valley Cottage",
-      "state": "NY",
-      "zipcode": "10989",
-      "distance_mi": null,
-      "distances": [],
-      "url": "https://runsignup.com/Race/NY/ValleyCottage/RRRSundayGroupRun",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race125304-scaled-logo-0.bMitNN.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 96080,
-      "name": "RRR Wednesday Evening Group Run (#BRUN)",
-      "date": "01/07/2026",
-      "city": "Nyack",
-      "state": "NY",
-      "zipcode": "10960",
-      "distance_mi": null,
-      "distances": [],
-      "url": "https://runsignup.com/Race/NY/Nyack/RocklandRoadRunnersGroupRun",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-102723-1767739567.8684-0.bPxzcV.png",
-      "reg_open": "T"
-    },
-    {
       "id": 178915,
       "name": "Race Through Connecticut 1M, 5K, 10K, 13.1, 26.2",
       "date": "03/28/2026",
@@ -265,211 +239,6 @@
       "reg_open": "T"
     },
     {
-      "id": 150711,
-      "name": "Running of the Bulls presented by Cash Cow NYC & RTBX",
-      "date": "12/12/2026",
-      "city": "Bronx",
-      "state": "NY",
-      "zipcode": "10471",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Bronx/RTBXRunningoftheBulls5K",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race150711-logo-0.bKVvOx.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 121117,
-      "name": "2026 Jingle Bell Run - Westchester, NY",
-      "date": "12/12/2026",
-      "city": "Purchase",
-      "state": "NY",
-      "zipcode": "10577",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Purchase/JingleBellRunWestchester2021",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-127693-1728914763.8328-0.bNdsvl.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 204854,
-      "name": "Run for Breast Cancer 5K/10K/13.1 NYC",
-      "date": "12/12/2026",
-      "city": "New York City",
-      "state": "NY",
-      "zipcode": "10001",
-      "distance_mi": 47,
-      "distances": [
-        "5K",
-        "10K",
-        "13.1 Miles",
-        "1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/NewYorkCity/RunForBreastCancer5K10KNYC1212",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-279391-1787704786.7468-0.bQJJxs.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 207982,
-      "name": "Sunrise Marathon 5K/10K/13.1 NYC",
-      "date": "12/12/2026",
-      "city": "New York City",
-      "state": "NY",
-      "zipcode": "10001",
-      "distance_mi": 47,
-      "distances": [
-        "5K",
-        "10K",
-        "13.1 Miles",
-        "1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/NewYorkCity/SunriseMarathon5K10KNYC1212",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-270821-1768499994.8115-0.bPAsSA.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 120667,
-      "name": "2026 Norwalk Jingle Bell 5K",
-      "date": "12/12/2026",
-      "city": "Norwalk",
-      "state": "CT",
-      "zipcode": "06851",
-      "distance_mi": 8,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Norwalk/NorwalkJingleBell5K",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-127243-1759337533.1537-0.bO3vW9.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 150906,
-      "name": "9th Annual Taco Trials",
-      "date": "12/12/2026",
-      "city": "Deep River",
-      "state": "CT",
-      "zipcode": "06417",
-      "distance_mi": null,
-      "distances": [
-        "10 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/DeepRiver/TacoTrials",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-213303-1730941570.8794-0.bNlbkc.jpg",
-      "reg_open": "T"
-    },
-    {
-      "id": 138902,
-      "name": "Bayport-Blue Point School District \u201cCommunity and Cocoa 5K\u201d",
-      "date": "12/12/2026",
-      "city": "Bayport",
-      "state": "NY",
-      "zipcode": "11705",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Bayport/BayportBluePointSchoolDistrictCommunityandCocoa5K",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-145471-1762525013.0346-0.bPdF9v.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 150408,
-      "name": "SRC Presents: A Backyard Ultra",
-      "date": "12/12/2026",
-      "city": "Hauppauge",
-      "state": "NY",
-      "zipcode": "11788",
-      "distance_mi": null,
-      "distances": [
-        "4.16 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/Hauppauge/SRCBackyardUltra",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-212742-1780415925.9753-0.bQhV21.jpg",
-      "reg_open": "T"
-    },
-    {
-      "id": 28028,
-      "name": "JINGLE ALL THE WAY 5K",
-      "date": "12/13/2026",
-      "city": "Seaford",
-      "state": "NY",
-      "zipcode": "11783",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/Seaford/JingleAllTheWay5km",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race28028-scaled-logo-0.bys1Uz.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 155287,
-      "name": "Feeding 500 Holiday Hustle",
-      "date": "12/13/2026",
-      "city": "Wilton",
-      "state": "CT",
-      "zipcode": "06897",
-      "distance_mi": 8,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Wilton/Feeding500HolidayHustle",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/img/logos/genericWebsiteLogos/running-shoe-300px.bMjMog.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 101469,
-      "name": "Dobbs Ferry Holiday Hustle 5k &  KIDS Reindeer Fun Run",
-      "date": "12/13/2026",
-      "city": "Dobbs Ferry",
-      "state": "NY",
-      "zipcode": "10522",
-      "distance_mi": null,
-      "distances": [
-        "5K",
-        "1K"
-      ],
-      "url": "https://runsignup.com/Race/NY/DobbsFerry/DobbsFerryHolidayHustle5k",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-108110-1795639947.5413-0.bRb0Ql.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 215505,
-      "name": "Snowy Owl Trail Race",
-      "date": "12/13/2026",
-      "city": "North Salem",
-      "state": "NY",
-      "zipcode": "10560",
-      "distance_mi": null,
-      "distances": [
-        "5 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/NorthSalem/SnowyOwl",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-292407-1791044750.999-0.bQWsYo.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 217485,
-      "name": "Eight Crazy Hours",
-      "date": "12/13/2026",
-      "city": "Rochelle Park",
-      "state": "NJ",
-      "zipcode": "07662",
-      "distance_mi": null,
-      "distances": [
-        "2 Miles",
-        "5K",
-        "10K",
-        "13.1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NJ/RochellePark/EightCrazyHours",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-294782-1792766579.1387-0.bQ23jZ.jpg",
-      "reg_open": "T"
-    },
-    {
       "id": 174328,
       "name": "The 12Ks of Christmas Run & 5K/10K",
       "date": "12/13/2026",
@@ -489,21 +258,6 @@
       "reg_open": "T"
     },
     {
-      "id": 5354,
-      "name": "The Holiday Run & Walk For Toys",
-      "date": "12/13/2026",
-      "city": "Stratford",
-      "state": "CT",
-      "zipcode": "06615",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Stratford/TheHoliday5kRunForToys",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race5354-logo-0.bLrvTk.png",
-      "reg_open": "T"
-    },
-    {
       "id": 220857,
       "name": "Run PB Member Holiday Party",
       "date": "12/16/2026",
@@ -517,6 +271,19 @@
       "reg_open": "F"
     },
     {
+      "id": 96080,
+      "name": "RRR Wednesday Evening Group Run (#BRUN)",
+      "date": "12/16/2026",
+      "city": "Nyack",
+      "state": "NY",
+      "zipcode": "10960",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/NY/Nyack/RocklandRoadRunnersGroupRun",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-102723-1767739567.8684-0.bPxzcV.png",
+      "reg_open": "T"
+    },
+    {
       "id": 194809,
       "name": "Fleet Feet Poughkeepsie's Red Suit Ramble",
       "date": "12/16/2026",
@@ -528,21 +295,6 @@
       "url": "https://runsignup.com/Race/NY/WappingersFalls/FleetFeetPoughkeepsieRedSuitRamble",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-266909-1762274261.9354-0.bPcIVv.png",
       "reg_open": "T"
-    },
-    {
-      "id": 199265,
-      "name": "Frosty Forest 5k",
-      "date": "12/19/2026",
-      "city": "Stratford",
-      "state": "CT",
-      "zipcode": "06614",
-      "distance_mi": 8,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/CT/Stratford/FrostyForest5k",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-272258-1768585909.5516-0.bPANQ1.png",
-      "reg_open": "F"
     },
     {
       "id": 122559,
@@ -561,6 +313,34 @@
       "reg_open": "T"
     },
     {
+      "id": 199265,
+      "name": "Frosty Forest 5k",
+      "date": "12/19/2026",
+      "city": "Stratford",
+      "state": "CT",
+      "zipcode": "06614",
+      "distance_mi": 8,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/CT/Stratford/FrostyForest5k",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-272258-1768585909.5516-0.bPANQ1.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 222215,
+      "name": "Jingle Jog with Rivertown Runners",
+      "date": "12/19/2026",
+      "city": "Tarrytown",
+      "state": "NY",
+      "zipcode": "10591",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/NY/Tarrytown/RTRJingleJog2026",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-300267-1797207460.485-0.bRhZwK.png",
+      "reg_open": "T"
+    },
+    {
       "id": 221093,
       "name": "Hastings Jingle Bell Dash 5k",
       "date": "12/20/2026",
@@ -573,6 +353,19 @@
       ],
       "url": "https://runsignup.com/Race/NY/HastingsOnHudson/HastingsJingleBellDash5k",
       "logo": "",
+      "reg_open": "T"
+    },
+    {
+      "id": 125304,
+      "name": "Weekend Group Runs At Rockland Lake",
+      "date": "12/20/2026",
+      "city": "Valley Cottage",
+      "state": "NY",
+      "zipcode": "10989",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/NY/ValleyCottage/RRRSundayGroupRun",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race125304-scaled-logo-0.bMitNN.png",
       "reg_open": "T"
     },
     {
@@ -711,19 +504,6 @@
       "reg_open": "T"
     },
     {
-      "id": 167277,
-      "name": "Woodmont Polar Bear Plunge",
-      "date": "12/31/2026",
-      "city": "Milford",
-      "state": "CT",
-      "zipcode": "06460",
-      "distance_mi": 12,
-      "distances": [],
-      "url": "https://runsignup.com/Race/CT/Milford/WoodmontPolarBearPlunge",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-233170-1719924946.1742-0.bMG_Js.jpg",
-      "reg_open": "T"
-    },
-    {
       "id": 201307,
       "name": "Roxbury Road Race Series Season Pass",
       "date": "12/31/2026",
@@ -750,34 +530,16 @@
       "reg_open": "T"
     },
     {
-      "id": 83049,
-      "name": "Brookfield Lions Run for Sight 4-Miler",
-      "date": "01/01/2027",
-      "city": "Brookfield",
+      "id": 167277,
+      "name": "Woodmont Polar Bear Plunge",
+      "date": "12/31/2026",
+      "city": "Milford",
       "state": "CT",
-      "zipcode": "06804",
-      "distance_mi": null,
-      "distances": [
-        "4 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Brookfield/BrookfieldLionsRunforSight4Miler",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-89700-1796354405.1118-0.bReJfL.jpg",
-      "reg_open": "T"
-    },
-    {
-      "id": 13880,
-      "name": "1st Day Live and Virtual 5K Run & 1 Mile Walk",
-      "date": "01/01/2027",
-      "city": "Fair Lawn",
-      "state": "NJ",
-      "zipcode": "07410",
-      "distance_mi": null,
-      "distances": [
-        "5K",
-        "1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NJ/FairLawn/1stDay5K",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race13880-scaled-logo-0.bysYoP.png",
+      "zipcode": "06460",
+      "distance_mi": 12,
+      "distances": [],
+      "url": "https://runsignup.com/Race/CT/Milford/WoodmontPolarBearPlunge",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-233170-1719924946.1742-0.bMG_Js.jpg",
       "reg_open": "T"
     },
     {
@@ -809,21 +571,6 @@
       ],
       "url": "https://runsignup.com/Race/CT/Orange/ChillyChiliRun",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race440-scaled-logo-0.bMiwvD.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 221515,
-      "name": "2027 New Year\u2019s Day Virtual 5K - New York",
-      "date": "01/01/2027",
-      "city": "New York",
-      "state": "NY",
-      "zipcode": "10001",
-      "distance_mi": 47,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NY/NewYork/VirtualNewYearSDayRunNewYork",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-299362-1796492074.8811-0.bRfeSQ.png",
       "reg_open": "T"
     },
     {
@@ -868,6 +615,21 @@
       "reg_open": "T"
     },
     {
+      "id": 132776,
+      "name": "RUN4VALOR LONG ISLAND",
+      "date": "01/01/2027",
+      "city": "Riverhead",
+      "state": "NY",
+      "zipcode": "11901",
+      "distance_mi": null,
+      "distances": [
+        "3.1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/Riverhead/RUN4LIFELONGISLAND",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-139345-1767529602.5497-0.bPwLYc.png",
+      "reg_open": "F"
+    },
+    {
       "id": 157422,
       "name": "Fleet Feet Poughkeepsie's 2027 New Year's Day Fun Run!",
       "date": "01/01/2027",
@@ -878,6 +640,81 @@
       "distances": [],
       "url": "https://runsignup.com/Race/NY/Poughkeepsie/FleetFeetPoughkeepsies2024NewYearsDayFunRun",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-220926-1796333106.2637-0.bReD4Y.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 221515,
+      "name": "2027 New Year\u2019s Day Virtual 5K - New York",
+      "date": "01/01/2027",
+      "city": "New York",
+      "state": "NY",
+      "zipcode": "10001",
+      "distance_mi": 47,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYork/VirtualNewYearSDayRunNewYork",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-299362-1796492074.8811-0.bRfeSQ.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 83049,
+      "name": "Brookfield Lions Run for Sight 4-Miler",
+      "date": "01/01/2027",
+      "city": "Brookfield",
+      "state": "CT",
+      "zipcode": "06804",
+      "distance_mi": null,
+      "distances": [
+        "4 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Brookfield/BrookfieldLionsRunforSight4Miler",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-89700-1796354405.1118-0.bReJfL.jpg",
+      "reg_open": "T"
+    },
+    {
+      "id": 126121,
+      "name": "Frozen Feet Challenge Presented by New Balance and CT RUN CO.",
+      "date": "01/01/2027",
+      "city": "Ridgefield",
+      "state": "CT",
+      "zipcode": "06877",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/CT/Ridgefield/FrozenFeetChallengeConnecticut",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-132690-1796832105.9657-0.bRgxTP.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 13880,
+      "name": "1st Day Live and Virtual 5K Run & 1 Mile Walk",
+      "date": "01/01/2027",
+      "city": "Fair Lawn",
+      "state": "NJ",
+      "zipcode": "07410",
+      "distance_mi": null,
+      "distances": [
+        "5K",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NJ/FairLawn/1stDay5K",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race13880-scaled-logo-0.bysYoP.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 196192,
+      "name": "Fleet Feet Hartford Winter Warriors 2027 Training Programs",
+      "date": "01/02/2027",
+      "city": "West Hartford",
+      "state": "CT",
+      "zipcode": "06107",
+      "distance_mi": null,
+      "distances": [
+        "5K",
+        "10K"
+      ],
+      "url": "https://runsignup.com/Race/CT/WestHartford/FleetFeetHartfordWinterTrainingPrograms",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-260576-1755539310.0924-0.bOO2DU.png",
       "reg_open": "T"
     },
     {
@@ -896,35 +733,6 @@
       ],
       "url": "https://runsignup.com/Race/NY/NewYork/KeepGoingRunVIRTUAL5K10K",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-284927-1787751598.2355-0.bQJUYU.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 126121,
-      "name": "Frozen Feet Challenge Presented by New Balance and CT RUN CO.",
-      "date": "01/02/2027",
-      "city": "Ridgefield",
-      "state": "CT",
-      "zipcode": "06877",
-      "distance_mi": null,
-      "distances": [],
-      "url": "https://runsignup.com/Race/CT/Ridgefield/FrozenFeetChallengeConnecticut",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-132690-1796832105.9657-0.bRgxTP.png",
-      "reg_open": "F"
-    },
-    {
-      "id": 196192,
-      "name": "Fleet Feet Hartford Winter Warriors 2026 Training Programs",
-      "date": "01/02/2027",
-      "city": "West Hartford",
-      "state": "CT",
-      "zipcode": "06107",
-      "distance_mi": null,
-      "distances": [
-        "5K",
-        "10K"
-      ],
-      "url": "https://runsignup.com/Race/CT/WestHartford/FleetFeetHartfordWinterTrainingPrograms",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-260576-1755539310.0924-0.bOO2DU.png",
       "reg_open": "T"
     },
     {
@@ -1140,6 +948,22 @@
       "reg_open": "T"
     },
     {
+      "id": 139954,
+      "name": "25th Sweetheart Run & Walk",
+      "date": "02/13/2027",
+      "city": "Litchfield",
+      "state": "CT",
+      "zipcode": "06759",
+      "distance_mi": null,
+      "distances": [
+        "5 Miles",
+        "3 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Litchfield/SweetheartRunWalk",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-146523-1795444766.8172-0.bRbfaE.png",
+      "reg_open": "T"
+    },
+    {
       "id": 209860,
       "name": "Valentine's Day Run 5K/10K/13.1 NYC",
       "date": "02/13/2027",
@@ -1176,37 +1000,6 @@
       "reg_open": "T"
     },
     {
-      "id": 139954,
-      "name": "25th Sweetheart Run & Walk",
-      "date": "02/13/2027",
-      "city": "Litchfield",
-      "state": "CT",
-      "zipcode": "06759",
-      "distance_mi": null,
-      "distances": [
-        "5 Miles",
-        "3 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Litchfield/SweetheartRunWalk",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-146523-1795444766.8172-0.bRbfaE.png",
-      "reg_open": "T"
-    },
-    {
-      "id": 209827,
-      "name": "Squatchy Onesiefest",
-      "date": "02/14/2027",
-      "city": "Mahwah",
-      "state": "NJ",
-      "zipcode": "07430",
-      "distance_mi": null,
-      "distances": [
-        "5K"
-      ],
-      "url": "https://runsignup.com/Race/NJ/Mahwah/SquatchyOnesiefest",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-285502-1785882770.9682-0.bQCMIs.png",
-      "reg_open": "T"
-    },
-    {
       "id": 69998,
       "name": "Love on the Run",
       "date": "02/14/2027",
@@ -1234,6 +1027,21 @@
       ],
       "url": "https://runsignup.com/Race/CT/NewHaven/IRISRunforRefugees",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-75815-1754490492.2219-0.bOK2z8.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 209827,
+      "name": "Squatchy Onesiefest",
+      "date": "02/14/2027",
+      "city": "Mahwah",
+      "state": "NJ",
+      "zipcode": "07430",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NJ/Mahwah/SquatchyOnesiefest",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-285502-1785882770.9682-0.bQCMIs.png",
       "reg_open": "T"
     },
     {
@@ -1336,6 +1144,21 @@
       ],
       "url": "https://runsignup.com/Race/CT/Warren/LakeWaramaugPolarBearRun",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-148337-1729711052.2565-0.bNguVm.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 27313,
+      "name": "Freezer 5 Miler",
+      "date": "02/28/2027",
+      "city": "Yorktown Heights",
+      "state": "NY",
+      "zipcode": "10598",
+      "distance_mi": null,
+      "distances": [
+        "5 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/YorktownHeights/Freezer5Miler",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race27313-logo-0.byxCba.png",
       "reg_open": "T"
     },
     {
@@ -1505,6 +1328,21 @@
       "url": "https://runsignup.com/Race/NY/WestPoint/FallenComradesHalfMarathon",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-61829-1795055554.6096-0.bQ_L_c.png",
       "reg_open": "T"
+    },
+    {
+      "id": 142788,
+      "name": "Fight for Air Climb New York City",
+      "date": "03/20/2027",
+      "city": "New York",
+      "state": "NY",
+      "zipcode": "10119",
+      "distance_mi": null,
+      "distances": [
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/NewYork/FightforAirClimbNewYorkCity",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race142788-logo-0.bJ4LUD.png",
+      "reg_open": "F"
     },
     {
       "id": 139885,
@@ -1913,21 +1751,6 @@
       "reg_open": "T"
     },
     {
-      "id": 160951,
-      "name": "Virtual Run Like A Mother 5k & Kids 1 Mile",
-      "date": "04/06/2027",
-      "city": "Ridgefield",
-      "state": "CT",
-      "zipcode": "06877",
-      "distance_mi": null,
-      "distances": [
-        "3.1 Miles"
-      ],
-      "url": "https://runsignup.com/Race/CT/Ridgefield/VirtualRunLikeAMother5k",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race160951-logo-0.bL2l_F.png",
-      "reg_open": "F"
-    },
-    {
       "id": 124568,
       "name": "THE SOUNDVIEW 5K presented by RTBX",
       "date": "04/10/2027",
@@ -2144,6 +1967,25 @@
       "reg_open": "F"
     },
     {
+      "id": 54915,
+      "name": "Mini MightyMan Triathlon presented by Cohen Children's Medical Center",
+      "date": "04/18/2027",
+      "city": "East Meadow",
+      "state": "NY",
+      "zipcode": "11554",
+      "distance_mi": null,
+      "distances": [
+        "8.25 Miles",
+        "6.25 Miles",
+        "8 Miles",
+        "2.31 Miles",
+        "2.62 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/EastMeadow/MiniMightyManTriathlon",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race54915-logo-0.bLrsyZ.png",
+      "reg_open": "T"
+    },
+    {
       "id": 218977,
       "name": "Charity Cooperative Suffolk County 5k",
       "date": "04/18/2027",
@@ -2173,25 +2015,6 @@
       "url": "https://runsignup.com/Race/NY/Katonah/TryTheTrail",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-272208-1768522266.9095-0.bPAyiA.png",
       "reg_open": "F"
-    },
-    {
-      "id": 54915,
-      "name": "Mini MightyMan Triathlon presented by Cohen Children's Medical Center",
-      "date": "04/18/2027",
-      "city": "East Meadow",
-      "state": "NY",
-      "zipcode": "11554",
-      "distance_mi": null,
-      "distances": [
-        "8.25 Miles",
-        "6.25 Miles",
-        "8 Miles",
-        "2.31 Miles",
-        "2.62 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/EastMeadow/MiniMightyManTriathlon",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race54915-logo-0.bLrsyZ.png",
-      "reg_open": "T"
     },
     {
       "id": 6883,
@@ -2527,6 +2350,21 @@
       ],
       "url": "https://runsignup.com/Race/NY/Wyandanch/AnnualWitnessWalk",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race107708-logo-0.bGr9Cb.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 160951,
+      "name": "Virtual Run Like A Mother 5k & Kids 1 Mile",
+      "date": "05/01/2027",
+      "city": "Ridgefield",
+      "state": "CT",
+      "zipcode": "06877",
+      "distance_mi": null,
+      "distances": [
+        "3.1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Ridgefield/VirtualRunLikeAMother5k",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race160951-logo-0.bL2l_F.png",
       "reg_open": "F"
     },
     {
@@ -2706,23 +2544,6 @@
       "reg_open": "T"
     },
     {
-      "id": 54919,
-      "name": "Mighty Mother's Day Du and Time Trial",
-      "date": "05/09/2027",
-      "city": "East Islip",
-      "state": "NY",
-      "zipcode": "11730",
-      "distance_mi": null,
-      "distances": [
-        "10.5 Miles",
-        "14.1 Miles",
-        "3 Miles"
-      ],
-      "url": "https://runsignup.com/Race/NY/EastIslip/MothersDayDuathlon",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race54919-logo-0.bEvUHM.png",
-      "reg_open": "T"
-    },
-    {
       "id": 127560,
       "name": "WeCare-Mother's Day 5K",
       "date": "05/09/2027",
@@ -2766,6 +2587,23 @@
       ],
       "url": "https://runsignup.com/Race/CT/Westport/CharityCooperativeFairfieldCounty5k",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-294221-1792077596.1189-0.bQ0o8C.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 54919,
+      "name": "Mighty Mother's Day Du and Time Trial",
+      "date": "05/09/2027",
+      "city": "East Islip",
+      "state": "NY",
+      "zipcode": "11730",
+      "distance_mi": null,
+      "distances": [
+        "10.5 Miles",
+        "14.1 Miles",
+        "3 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/EastIslip/MothersDayDuathlon",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race54919-logo-0.bEvUHM.png",
       "reg_open": "T"
     },
     {
@@ -2921,19 +2759,6 @@
       "reg_open": "F"
     },
     {
-      "id": 215858,
-      "name": "4th Semi-Annual Any Drink Mile",
-      "date": "05/21/2027",
-      "city": "Brooklyn",
-      "state": "NY",
-      "zipcode": "11222",
-      "distance_mi": null,
-      "distances": [],
-      "url": "https://runsignup.com/Race/NY/Brooklyn/TheRdSemiAnnualAnyDrinkMile",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/img/logos/genericWebsiteLogos/running-shoe1-300px.bMjMog.png",
-      "reg_open": "F"
-    },
-    {
       "id": 193077,
       "name": "Moonlight 5K",
       "date": "05/21/2027",
@@ -2973,7 +2798,20 @@
         "10K"
       ],
       "url": "https://runsignup.com/Race/NY/Brooklyn/BQBE10K",
-      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-269021-1764996337.7686-0.bPm7tX.jpg",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-269021-1797205962.5667-0.bRhY_k.jpg",
+      "reg_open": "T"
+    },
+    {
+      "id": 215858,
+      "name": "4th Semi-Annual Any Drink Mile",
+      "date": "05/22/2027",
+      "city": "Brooklyn",
+      "state": "NY",
+      "zipcode": "11222",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/NY/Brooklyn/TheRdSemiAnnualAnyDrinkMile",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/img/logos/genericWebsiteLogos/running-shoe1-300px.bMjMog.png",
       "reg_open": "T"
     },
     {
@@ -3057,6 +2895,21 @@
       "reg_open": "T"
     },
     {
+      "id": 138922,
+      "name": "RACE AROUND THE LAKE",
+      "date": "05/30/2027",
+      "city": "New Hartford",
+      "state": "CT",
+      "zipcode": "06057",
+      "distance_mi": null,
+      "distances": [
+        "3.5 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/NewHartford/RACEAROUNDTHELAKE",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race138922-logo-0.bMgv8G.png",
+      "reg_open": "T"
+    },
+    {
       "id": 137788,
       "name": "Run the Vineyards - Memorial Day at Pindar 5K",
       "date": "05/30/2027",
@@ -3136,6 +2989,145 @@
       "distances": [],
       "url": "https://runsignup.com/Race/NY/EastMeadow/LivFreeHourHockeyMarathonLongIsland",
       "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-240494-1787856909.6848-0.bQKiGn.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 204102,
+      "name": "Squatch the Hook",
+      "date": "06/05/2027",
+      "city": "Valley Cottage",
+      "state": "NY",
+      "zipcode": "10989",
+      "distance_mi": null,
+      "distances": [
+        "10K",
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/NY/ValleyCottage/HookySquatchyLakeToSummit",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-278502-1785883008.163-0.bQCMMa.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 204636,
+      "name": "Fire Tower Trail Races",
+      "date": "06/06/2027",
+      "city": "Cross River",
+      "state": "NY",
+      "zipcode": "10518",
+      "distance_mi": null,
+      "distances": [
+        "13.1 Miles",
+        "10K"
+      ],
+      "url": "https://runsignup.com/Race/NY/CrossRiver/FireTowerRaces",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-279140-1775339539.6112-0.bP0yGt.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 8764,
+      "name": "TEF Tenafly 5K Run and Dog Walk",
+      "date": "06/06/2027",
+      "city": "Tenafly",
+      "state": "NJ",
+      "zipcode": "07670",
+      "distance_mi": null,
+      "distances": [
+        "5K",
+        "1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NJ/Tenafly/Tenafly5KRunandDogWalk",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-15618-1775082546.7782-0.bPZzWY.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 88240,
+      "name": "Brookfield Lions Strides to Cure Diabetes 5-Miler",
+      "date": "06/06/2027",
+      "city": "Brookfield",
+      "state": "CT",
+      "zipcode": "06804",
+      "distance_mi": null,
+      "distances": [
+        "5 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Brookfield/BrookfieldLionsJDRFStridestoCureDiabetes5Miler",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-94891-1748531275.3124-0.bOohHl.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 26776,
+      "name": "TriRidgefield Sprint Triathlon and Duathlon",
+      "date": "06/06/2027",
+      "city": "Ridgefield",
+      "state": "CT",
+      "zipcode": "06877",
+      "distance_mi": null,
+      "distances": [],
+      "url": "https://runsignup.com/Race/CT/Ridgefield/TriRidgefield",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race26776-logo-0.bLAFHf.png",
+      "reg_open": "F"
+    },
+    {
+      "id": 160501,
+      "name": "Ambulance Driver 5K                                 at BADSONS Brewery",
+      "date": "06/09/2027",
+      "city": "Derby",
+      "state": "CT",
+      "zipcode": "06418",
+      "distance_mi": null,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/CT/Derby/Brewery5K",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race160501-logo-0.bL0JEL.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 102244,
+      "name": "Gaylord Gauntlet",
+      "date": "06/12/2027",
+      "city": "Wallingford",
+      "state": "CT",
+      "zipcode": "06492",
+      "distance_mi": 32,
+      "distances": [
+        "5K"
+      ],
+      "url": "https://runsignup.com/Race/CT/Wallingford/GaylordGauntlet",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-108885-1792511932.1514-0.bQ14-8.jpg",
+      "reg_open": "F"
+    },
+    {
+      "id": 113896,
+      "name": "Bikes & Beers Stratford",
+      "date": "06/12/2027",
+      "city": "Stratford",
+      "state": "CT",
+      "zipcode": "06615",
+      "distance_mi": null,
+      "distances": [
+        "100K",
+        "45 Miles",
+        "30 Miles",
+        "15 Miles"
+      ],
+      "url": "https://runsignup.com/Race/CT/Stratford/BikesandBeersStratford",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/uploads/generic/genericImage-websiteLogo-120473-1796744625.2108-0.bRgcwX.png",
+      "reg_open": "T"
+    },
+    {
+      "id": 44629,
+      "name": "The Brooklyn Queens Brewery Express Half Marathon",
+      "date": "06/12/2027",
+      "city": "Glendale",
+      "state": "NY",
+      "zipcode": "11385",
+      "distance_mi": null,
+      "distances": [
+        "13.1 Miles"
+      ],
+      "url": "https://runsignup.com/Race/NY/Glendale/BQBEHALFMARATHON",
+      "logo": "https://d368g9lw5ileu7.cloudfront.net/races/race44629-logo-0.bJXnB_.png",
       "reg_open": "T"
     }
   ]
